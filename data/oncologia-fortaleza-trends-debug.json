@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-11-23T21:48:28.708Z",
+  "executadoEm": "2026-11-30T22:59:16.136Z",
   "geoPrincipal": "BR-CE",
   "geoFallback": "BR",
   "termosCarregados": 17,
@@ -16,37 +16,37 @@
       "tentativas": [
         {
           "geo": "BR-CE",
-          "status": "ok",
-          "pontos": 91
+          "status": "erro",
+          "erro": "resposta não-JSON (HTML/erro): <html lang=\"en\" dir=ltr><meta charset=utf-8><meta name=viewport content=\"initial"
+        },
+        {
+          "geo": "BR",
+          "status": "erro-fallback",
+          "erro": "resposta não-JSON (HTML/erro): <html lang=\"en\" dir=ltr><meta charset=utf-8><meta name=viewport content=\"initial"
         }
       ],
       "geoUsado": "BR-CE",
-      "pontos": 91,
+      "pontos": 0,
       "resultadosPorTermo": [
         {
           "termo": "oncologia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "tratamento de câncer Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "quimioterapia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "radioterapia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "ICC Fortaleza",
-          "status": "ok",
-          "ultimo": 10
+          "status": "indisponivel"
         }
       ]
     },
@@ -62,11 +62,16 @@
       "tentativas": [
         {
           "geo": "BR-CE",
-          "status": "ok",
+          "status": "erro",
+          "erro": "resposta não-JSON (HTML/erro): <html lang=\"en\" dir=ltr><meta charset=utf-8><meta name=viewport content=\"initial"
+        },
+        {
+          "geo": "BR",
+          "status": "ok-fallback",
           "pontos": 91
         }
       ],
-      "geoUsado": "BR-CE",
+      "geoUsado": "BR",
       "pontos": 91,
       "resultadosPorTermo": [
         {
@@ -91,7 +96,7 @@
         },
         {
           "termo": "câncer de próstata Fortaleza",
-          "status": "ok",
+          "status": "sem-interesse-detectado",
           "ultimo": 0
         }
       ]
@@ -117,8 +122,8 @@
       "resultadosPorTermo": [
         {
           "termo": "biópsia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "ok",
+          "ultimo": 5
         },
         {
           "termo": "imunoterapia Fortaleza",
@@ -132,12 +137,12 @@
         },
         {
           "termo": "medicamento oncológico SUS",
-          "status": "sem-interesse-detectado",
+          "status": "ok",
           "ultimo": 0
         },
         {
           "termo": "plano de saúde oncologia Ceará",
-          "status": "ok",
+          "status": "sem-interesse-detectado",
           "ultimo": 0
         }
       ]
@@ -152,15 +157,10 @@
         {
           "geo": "BR-CE",
           "status": "ok",
-          "pontos": 0
-        },
-        {
-          "geo": "BR",
-          "status": "ok-fallback",
           "pontos": 91
         }
       ],
-      "geoUsado": "BR",
+      "geoUsado": "BR-CE",
       "pontos": 91,
       "resultadosPorTermo": [
         {
@@ -180,13 +180,13 @@
     "termo": "instagram",
     "geo": "BR",
     "pontos": 91,
-    "ultimoValor": 80,
+    "ultimoValor": 78,
     "status": "wrapper-ok"
   },
   "resumo": {
-    "comDados": 3,
-    "semDados": 0,
-    "semInteresse": 14,
+    "comDados": 2,
+    "semDados": 5,
+    "semInteresse": 10,
     "total": 17
   }
 }
