@@ -5,13 +5,281 @@
   "segmento": "Oncologia",
   "cidade": "Fortaleza",
   "estado": "CE",
-  "atualizadoEm": "2026-12-04T17:46:45.945Z",
+  "atualizadoEm": "2026-12-06T17:42:20.853Z",
   "ultimaExecucao": {
     "mode": "daily",
-    "em": "2026-12-04T17:46:45.945Z"
+    "em": "2026-12-06T17:42:20.853Z"
   },
   "proximaAtualizacao": "notícias/leis diárias",
   "noticias": [
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Acidente entre motocicletas e animal na pista deixa três mortos e uma mulher gravemente ferida no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/acidente-entre-motocicletas-e-animal-na-pista-deixa-tres-mortos-e-uma-mulher-gravemente-ferida-no-ceara.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Vencedor de R$ 128 milhões na Mega-Sena fez aposta simples em cidade de 51 mil habitantes no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/vencedor-de-r-128-milhoes-na-mega-sena-fez-aposta-simples-em-cidade-de-51-mil-habitantes-no-ceara.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Produtor musical acusado de promover Comando Vermelho no Ceará é preso em operação",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/produtor-musical-acusado-de-promover-comando-vermelho-no-ceara-e-preso-em-operacao.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Candidata a miss achada morta em Fortaleza estudava direito e era experiente em concursos de beleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/candidata-a-miss-achada-morta-em-fortaleza-estudava-direito-e-era-experiente-em-concursos-de-beleza.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Fuvest aplica segunda fase do vestibular 2027 pela primeira vez em Fortaleza neste domingo e segunda",
+      "url": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/06/fuvest-aplica-segunda-fase-do-vestibular-2027-pela-primeira-vez-em-fortaleza.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Como funciona a lei no Ceará que proíbe ultraprocessados em escolas, similar a projeto aprovado no Senado",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/como-funciona-a-lei-no-ceara-que-proibe-ultraprocessados-em-escolas-similar-a-projeto-aprovado-no-senado.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Fortaleza (CE): sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-fortaleza-ce-sol-com-muitas-nuvens-de-manha-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-o-tempo-ainda-nao-abre.ghtml",
+      "data": "2026-12-06",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "Google News",
+      "titulo": "Fortaleza recebe mutirão gratuito de combate ao câncer de pele - O POVO",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzltOXkzckN1MG16UzcydnQ2Z3A4cmFRSldkdlU0dXpQcDVkQUtBb2NwRjU0Q3E0S1BoTlh3TDRRWkctbWNDQllJMmwzcDBqdkVGdnZxSmp6M1daNVN2T21Ocm9lbzhic085bk9zMF9ObGtLY2s0U2huOUZBQ3E5bWY0eGY2MllKZWRoeVM5R0tYZkZyenQzaEdlRjZLam5wYjNvT1JwS3pFTTlRdzI5QVEtNUFycW1DNEtZYQ?oc=5",
+      "data": "2026-12-05",
+      "termo": "tratamento de câncer Fortaleza",
+      "veiculos": [
+        "Google News"
+      ],
+      "origem": "auto",
+      "incluir": true,
+      "score": 5,
+      "tema": "oncologia",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Denúncia anônima leva polícia a prender suspeito de comercializar anabolizantes falsificados no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/denuncia-anonima-leva-policia-a-prender-suspeito-de-comercializar-anabolizantes-falsificados-no-ceara.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": true,
+      "score": 3,
+      "tema": "saúde",
+      "tom": "Negativo"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Candidata a miss é achada morta em apartamento em Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/candidata-a-miss-e-achada-morta-em-fortaleza.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Dois homens são presos com 75 pares de tênis furtados de fábrica no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/dois-homens-sao-presos-com-75-pares-de-tenis-furtados-de-fabrica-no-ceara.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Enfermeira é assassinada e tem corpo abandonado embaixo de ponte no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/enfermeira-e-assassinada-e-tem-corpo-abandonado-embaixo-de-ponte-no-ceara.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Incêndio atinge sucata em Fortaleza; vídeo",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/incendio-atinge-sucata-em-fortaleza-video.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Sogro e genro morrem em queda de estrutura de fábrica no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/sogro-e-genro-morrem-em-queda-de-estrutura-de-fabrica-no-ceara.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Negativo"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Universitários morrem em colisão entre carro e motocicleta no interior do Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/universitarios-morrem-em-colisao-entre-carro-e-motocicleta-no-interior-do-ceara.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Negativo"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Crianças de comunidade isolada no sertão do Ceará descem trilha por 40 minutos para ir à escola todos os dias",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/cerca-de-20-criancas-de-comunidade-isolada-no-sertao-do-ceara-descem-trilha-ingreme-por-40-minutos-para-ir-a-escola-todos-os-dias.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Fortaleza (CE): sol com muitas nuvens de manhã passando a nublado, com possibilidade de garoa, à noite; à noite o tempo ainda não abre",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-fortaleza-ce-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+      "data": "2026-12-05",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "Google News",
+      "titulo": "Dezembro Laranja mobiliza público no Centro Dona Libânia - O POVO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemN6MFM2QXV1blJQVkdPZEhaUE1XQ2NHNFc2NWI4UjVDako0dVpMUTRfLXNiOGRPaFlBaVlFTENmVV9KMVp0MHdoekxpVkZVTDBROXpzUmVYend2STh1dWw4QktWcEM2MkROVzhLV3JPVGlEdG9TVlg1dVNLNFoyTTNaQkJJTjJnNkI0aERsem9aSVBTQ1dlWlZ0UVZpRTVGM29lQW5RRUJzbkFfSUJIVlRrM1ZVMFk?oc=5",
+      "data": "2026-12-05",
+      "termo": "biópsia Fortaleza",
+      "veiculos": [
+        "Google News"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Suspeito é preso por usar número antigo de depósito de construção para aplicar golpes na Grande Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/suspeito-e-preso-por-usar-numero-antigo-de-deposito-de-construcao-para-aplicar-golpes-na-grande-fortaleza.ghtml",
+      "data": "2026-12-04",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": true,
+      "score": 3,
+      "tema": "saúde",
+      "tom": "Neutro"
+    },
     {
       "veiculo": "G1 Ceará",
       "titulo": "Saiba onde realizar teste para mpox em Fortaleza; 11 postos de saúde funcionam no fim de semana",
@@ -38,6 +306,48 @@
       "incluir": true,
       "score": 3,
       "tema": "saúde",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Prefeitura de Fortaleza realiza Mutirão Zera Dívida 2026 para renegociar débitos, com descontos de até 99,9%; veja como participar",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/prefeitura-de-fortaleza-realiza-mutirao-zera-divida-2026-veja-como-participar.ghtml",
+      "data": "2026-12-04",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Negativo"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Falsos taxista e passageiro são presos por tráfico de drogas na orla de Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/falsos-taxista-e-passageiro-sao-presos-por-trafico-de-drogas-na-orla-de-fortaleza.ghtml",
+      "data": "2026-12-04",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Prefeitura divulga locais e datas das atrações do réveillon 2027 de Fortaleza; confira",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/locais-das-atracoes-do-reveillon-de-fortaleza-2027.ghtml",
+      "data": "2026-12-04",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
       "tom": "Neutro"
     },
     {
@@ -109,6 +419,20 @@
       "score": 2,
       "tema": "local",
       "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Sebrae apresenta indicadores e conquistas do empreendedorismo na região Norte ",
+      "url": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/04/sebrae-apresenta-indicadores-e-conquistas-do-empreendedorismo-na-regiao-norte.ghtml",
+      "data": "2026-12-04",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Positivo"
     },
     {
       "veiculo": "G1 Ceará",
@@ -338,20 +662,6 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Fortaleza (CE): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/03/previsao-do-tempo-hoje-para-fortaleza-ce-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-      "data": "2026-12-03",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
       "titulo": "Golpe milionário na Caixa: como salão de beleza e borracharia ‘viravam’ construtoras para obter empréstimos",
       "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/03/golpe-milionario-na-caixa-como-salao-de-beleza-e-borracharia-viravam-construtoras-para-obter-emprestimos.ghtml",
       "data": "2026-12-03",
@@ -463,21 +773,6 @@
       "tom": "Negativo"
     },
     {
-      "veiculo": "Google News",
-      "titulo": "Justiça mantém obrigação do Estado de fornecer medicamento oncológico não incorporado ao SUS a idoso - Bom Dia Advogado",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFRLeGlaUXAyZ1ZkOEc5ZGVIYnMzLXRWVGo5c0I0R052UHZTYXoxWTJJTi1PZ1NpTVBxVzFJWk5aekNnWmF6YXBWWUlpTktmSHhJOGtjaHV2V1dnTlpWX1YtaGpZRms3OWxuYXZJUDR3c3ZmU3lnVEVEQlJTZVhFZmVaNkJnVlhkOFJHdWk2czRzV3NQdDEwU1RhZ0dBczJJSnBGSQ?oc=5",
-      "data": "2026-12-02",
-      "termo": "medicamento oncológico SUS",
-      "veiculos": [
-        "Google News"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "saúde",
-      "tom": "Neutro"
-    },
-    {
       "veiculo": "G1 Ceará",
       "titulo": "Homem é preso por tentar matar a ex-mulher pela segunda vez no interior do Ceará",
       "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/02/homem-e-preso-por-tentar-matar-a-ex-mulher-pela-segunda-vez-no-interior-do-ceara.ghtml",
@@ -579,20 +874,6 @@
       "veiculo": "G1 Ceará",
       "titulo": "Escolas estaduais de educação profissional no interior do Ceará estão com inscrições abertas; confira datas",
       "url": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/02/escolas-estaduais-de-educacao-profissional-no-interior-do-ceara-estao-com-inscricoes-abertas-confira-datas.ghtml",
-      "data": "2026-12-02",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Fortaleza (CE): sol com algumas nuvens; chove rápido durante o dia e à noite",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/02/previsao-do-tempo-hoje-para-fortaleza-ce-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
       "data": "2026-12-02",
       "veiculos": [
         "G1 Ceará"
@@ -731,25 +1012,10 @@
     },
     {
       "veiculo": "Google News",
-      "titulo": "SUS avalia oferecer novo medicamento para pacientes com câncer de mama metastático - Jornal Folha do Progresso",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0JwRWdYYTJKSmYyd1VQOXNDZGZQaG9aWmJIXzBhaXhWbFJ0eTJyM3hVMXo1R3dZMVZiZDVIVnpid1VSMkhwZVBvZnFheF9PUzZqMXRyRGhaTHJTTnJ1QTFRc1NSNWdMNk9UUUxPVU9hYXExTlZUVUtSNDJFYzJTSjJEQXVxTGpjVWh3bVF2TTZXUnJ6ZzdWLTFLNzYtYThXbXlfQVpZWUFWZzk3dnNfTGZlT3JQN05MM0VLSQ?oc=5",
-      "data": "2026-12-01",
-      "termo": "medicamento oncológico SUS",
-      "veiculos": [
-        "Google News"
-      ],
-      "origem": "auto",
-      "incluir": true,
-      "score": 9,
-      "tema": "oncologia",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "Google News",
       "titulo": "Onde tratar o câncer no Ceará? Conheça os serviços de referência na Capital e no Interior - O POVO",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUXhocG1hbTN1YVhkOFFka29GREpJMDcyQ3p0cWF0U1BnNWRmc0FPUUxncmZrbUtJOTVOaVJXbDVWLXNZZk5wVkZwQTB3Y1Jpb0M0QWR6MTc5cGZhaENGd1ljWVJnbFJtX2Q2RjBmdmlZNHZRSmRpY3lGdFZoM2NMX05fc3piRGpDVXVzUHZ6OE5DdmhtSzBlZDU4bHp4dF9MOE4yRXh0TXlBYlhrLVotZGhzTFBjamxjdmxHUURUaUhoR25fX0JsM0Q3TFJmRTlCc0NWV0loRjMxU0c4YzdkUkh6bGMzTk85YS1XeW93VTJiX0JhYmdMSWdnbjg?oc=5",
       "data": "2026-12-01",
-      "termo": "câncer infantil Fortaleza",
+      "termo": "hospital oncológico Fortaleza",
       "veiculos": [
         "Google News"
       ],
@@ -870,288 +1136,29 @@
       "score": 2,
       "tema": "local",
       "tom": "Negativo"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "81 veículos elétricos são apreendidos na Beira Mar de Fortaleza desde janeiro",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/apos-proibicao-81-veiculos-eletricos-sao-apreendidos-na-beira-mar-de-fortaleza.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Homem é preso com 30 kg de drogas e arma em sítio no interior do Ceará",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/homem-e-preso-com-30-kg-de-drogas-e-arma-em-sitio-no-interior-do-ceara.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Incêndio atinge área de vegetação em bairros de Sobral, no Ceará; vídeo",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/incendio-atinge-area-de-vegetacao-em-sobral.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Jovem morto pelo pai: mãe da vítima, que também foi baleada, presta depoimento à polícia e relata histórico de ameaças do ex-companheiro",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/jovem-morto-pelo-pai-mae-da-vitima-presta-depoimento-a-policia.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Candidata foi aliciada a participar de fraude na obtenção de CNH por instrutor de autoescola",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/candidata-foi-aliciada-a-participar-de-fraude-na-obtencao-de-cnh-por-instrutor-de-autoescola.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Negativo"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Beach Park abre 206 vagas de emprego temporárias para alta estação; veja como se candidatar",
-      "url": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/01/beach-park-abre-206-vagas-de-emprego-temporarias-para-alta-estacao-veja-como-se-candidatar.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Esquema para fraudar CNH indicava a candidatos melhores horários e pista para realizar prova prática",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/esquema-para-fraudar-cnh-indicava-a-candidatos-melhores-horarios-e-pista-para-realizar-prova-pratica.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Pai que matou filho e atirou na ex-companheira usou arma de ex-PM para cometer o crime",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/01/pai-que-matou-filho-e-atirou-na-ex-companheira-usou-arma-de-ex-pm-para-cometer-o-crime.ghtml",
-      "data": "2026-12-01",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "Google News",
-      "titulo": "SUS avalia incorporar novo remédio contra câncer de mama metastático - viva.com.br",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjNIcjMwamhjQjhYSFNPVV9xR0VWUEVoUWllc0xMeF8xb3RFWEw4WlRtS2tHSnZ3T2hLQTJ2VGFoeGQ2bEdWc3pGMG93SHhPSE4wYkdJT0JXUW01bDRiU3NjYXd4VFRYNW5tQ25WVlZrbk9DQmZZVi1Sc2ViVWRVRXNMX0JncnZVaU1iZmNrZEtHcFF4NmxTMnJBUjBDbl9GYXBHMlBmdDVsNk4zY2lJNw?oc=5",
-      "data": "2026-11-30",
-      "termo": "medicamento oncológico SUS",
-      "veiculos": [
-        "Google News"
-      ],
-      "origem": "auto",
-      "incluir": true,
-      "score": 7,
-      "tema": "oncologia",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "Google News",
-      "titulo": "Bazar natalino arrecada recursos para acolher crianças em tratamento contra o câncer em Fortaleza - GCMais",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd0c2WmE3T09vWFdCV2docW4yZmhkbElJd3paT28yZEp2QS1JR2s0b2RnRWdyclczai1mSmlpZE01OTVGQU1oaHRxNGVpaW41aGdsYVhseTBrZXE1eEdxRnBZb05aLWx1ekhGRW5rdlU5OXZ5eU16eEtkS1BVaWp5Q3VnVlZ3THlBanJWY2RKTVBBZThWVF9KVWlxbGg4cVZyZUpyLW0wZGwtZFhaLUZ2Y2FNeXdkSkdJZC1lWFBOWVE4THJyWWlEMU5XeXlfNEJjMlFPUjZB?oc=5",
-      "data": "2026-11-30",
-      "termo": "tratamento de câncer Fortaleza",
-      "veiculos": [
-        "Google News"
-      ],
-      "origem": "auto",
-      "incluir": true,
-      "score": 5,
-      "tema": "oncologia",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Esquema suspeito de fraudar CNH promete aprovação em prova prática por até R$ 1 mil em Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/esquema-suspeito-de-fraudar-cnh-promete-aprovacao-em-prova-pratica-por-ate-r-1-mil-em-fortaleza.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": true,
-      "score": 3,
-      "tema": "saúde",
-      "tom": "Positivo"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Fortaleza pode recomendar suspensão de eventos por causa de calor extremo associado ao fenômeno El Niño",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/fortaleza-pode-recomendar-suspensao-de-eventos-por-causa-de-calor-extremo-associado-ao-fenomeno-el-nino.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": true,
-      "score": 3,
-      "tema": "saúde",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Famílias são expulsas de casa após ameaça de facção em Sobral, no Ceará",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/familias-sao-expulsas-de-casa-apos-ameaca-de-faccao-em-sobral-no-ceara.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "‘Cheiro de queimado e barulho ensurdecedor’: passageiro relata tensão em avião com destino à Fortaleza que pegou fogo no motor",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/passageiro-relata-tensao-em-aviao-com-destino-a-fortaleza-que-pegou-fogo-no-motor.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Curso gratuito de informática prepara jovens para o mercado de trabalho na Grande Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/11/30/curso-gratuito-de-informatica-prepara-jovens-para-o-mercado-de-trabalho-na-grande-fortaleza.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Escolas de Fortaleza começam nesta quinta-feira (3) a fechar uma hora mais cedo devido ao calor causado pelo El Niño",
-      "url": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/11/30/escolas-de-fortaleza-comecam-a-fechar-uma-hora-mais-cedo-devido-ao-calor-causado-pelo-el-nino.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Andrea Bocelli anuncia data de show em Fortaleza para 2027",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/andrea-bocelli-anuncia-data-de-show-em-fortaleza-para-2027.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Motociclista morre ao perder o controle do veículo e bater em placa no Ceará",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/motociclista-morre-ao-perder-o-controle-do-veiculo-e-bater-em-placa-no-ceara.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Negativo"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Adolescente morto pelo pai ao tentar proteger a mãe é sepultado em Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/adolescente-morto-pelo-pai-ao-tentar-proteger-a-mae-e-sepultado-em-fortaleza.ghtml",
-      "data": "2026-11-30",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
     }
   ],
   "atosLei": [
     {
       "titulo": "Matéria legislativa",
       "fonte": "Senado Federal",
-      "data": "2026-12-04",
+      "data": "2026-12-06",
       "url": "https://www25.senado.leg.br/",
       "tema": "legislativo-federal",
       "impacto": "BAIXO",
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa aprova novo remédio oral contra câncer de pulmão - Assine Abril",
+      "titulo": "Anvisa aprova novo medicamento para câncer de pulmão - Portal AquiVale",
+      "fonte": "Anvisa",
+      "data": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzVISnNUeVhYNk5xWWhnaGJlaHZ5eC1sNU1obWt6cmxkRURCRUtiZVE1ZW93SkdON1p5X3J1cGtPcmYzLU5WcXRWODlFVnE5d1FEV1RubTN0eVVEMXlFc1NoampOZmt3dWVyX21GSHA3eFpIM2NXS3RhUDFEMDZIeFI0VG9xaEZmbWc?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa aprova novo remédio oral contra câncer de pulmão | Veja Saúde - Assine Abril",
       "fonte": "Anvisa",
       "data": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXRoNXdtbHpwXzdYVkRzcjd5VUd5N3pZcUNxLW1Hcmc4RXIwQ0JxUy12Y1BDZG56RldHMkloejdtRGNPR2FoWjhRMUo1dDc1RVFCd0JmNGdWQ1pacW5PN09mOWllYjZiZzJzTU5CbTZXcFhBTGI2TnVpbW1DRXBBVmxHT01ONlEtcTVBdmhqdGViT3lJRlBr?oc=5",
@@ -1160,7 +1167,7 @@
       "origem": "auto"
     },
     {
-      "titulo": "Novo remédio para câncer de pulmão avançado é aprovado pel Anvisa - TVBV ONLINE",
+      "titulo": "Novo remédio para câncer de pulmão avançado é aprovado pela Anvisa - TVBV ONLINE",
       "fonte": "Anvisa",
       "data": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVlRYaTRqaUtOUUwtNTd0LTZmbGt6ZkRZRDd3b0dRZmhnWkg2dWhJN1QxTE9uSUE0NGhzSnVxYndHakxSMmRBVWpTQnJNdDRhQTNRNUhfRWNacXMyUzR5cnFsOUJSWm1vUWNVUkVZZWNKd25vN1FvRm1MVFhud0w1M3JWeDFYRjJGc2l5aVhsQ2g0Nllx?oc=5",
@@ -1169,10 +1176,10 @@
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa aprova o Hyrnuo, da Bayer, para câncer de pulmão com mutação no gene HER2 - Agora RN",
-      "fonte": "Anvisa",
+      "titulo": "Hackathon SUS anuncia startups vencedoras com projetos voltados ao cuidado oncológico — Ministério da Saúde - GOV.BR",
+      "fonte": "Ministério da Saúde",
       "data": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOGczcW5WdWxDWGhmRFVFcXFjWHdRZUcwZWEzdGFBbFdnTmhTUWxlNGxVbFNHRnJZYmJlbDVrUHQ4TXpOV1l6UF9qaElCMk5lSEVQSU5RUGVIUW9OYzhhR3dmbmFzdS1meXFHemRCclk5UmdpcGpXMGlBWnpNb1hqTzAzdzdFb1ZEaGJpTFBPVkVwbXhHZjRoblhCQS02TGFiX2o2Q1VISEpITHpYNloyOHg2UnJoQldoR1RWR3ltaW92U25HbkZEcFBuZGxpMElCaWFaVDZvdjRxaUhZTUVGNld3?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1205,15 +1212,6 @@
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa aprova novo remédio para câncer de pulmão avançado; esperança - São Joaquim Online",
-      "fonte": "Anvisa",
-      "data": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdE5mbl95ODFvbVA5aGQ5bEdjajRNSElMaExuYkFiblZXcjYydnA2OXQ0LXpYUHAwcmdTc3RRSkVNOWxjcFR4YmZZUVlHbndRa0I0T1pOX1dta1ZhU3BkUlNxaWwwdnZGSTl5UGhKRVd6Rmc3S2F3NDBuNEVQNWx0MjA2SkdLUU50cWs2VWpLTzZ0aW5uNVNDVFd0NDFpQkFPbjFhZ0p3cm1QZFR3Q2RkbnVhcXJLTElJMWtRRw?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
       "titulo": "Saiba como funciona o remédio contra o câncer de pulmão aprovado pela Anvisa - Terra",
       "fonte": "Anvisa",
       "data": "2026-12-03",
@@ -1223,10 +1221,10 @@
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa aprova novo remédio para câncer de pulmão; entenda - InfoMoney",
-      "fonte": "Anvisa",
-      "data": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5",
+      "titulo": "Novo modelo para oferta de oncológicos testa capacidade de organização dos estados - Futuro da Saúde",
+      "fonte": "Regulatório (via imprensa)",
+      "data": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSXVXQ2ZHQUZGMlZSSnRtX0Zrb3BjMF9nVUZjV2JaNnI1blJUTURoWTQ2UF9YSU1qOWl4aXQtZURZOVR3MldvY1BaOWxReGw3Wmx1TVpTNDBhSzR4cHBqSDAyNXJDaGJXdVVZMmswWnYzeFFSeWJzbTlGZ3RkTU81TW41UXdfbVVBclRkZ1AtZHJ4V0cy?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1241,10 +1239,19 @@
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa aprova registro do Hertuzo para tratamento do câncer de mama HER2-positivo - Radio Tropical – Três Corações",
+      "titulo": "Anvisa aprova novo remédio para câncer de pulmão; entenda - InfoMoney",
       "fonte": "Anvisa",
       "data": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazNEc2dPWmhoTVdSYVFyZnl0UHo4clVSa0N3MGVjUWRwdzJoeTNRZWQ0b0hsalNRRDNtN1ItNW03bUM4bDMxVnhubHZwbGkwRFY2d3JTU2wwdDVKeFJPUWc1U19PQTd6a0pXaS1mNUd5SmtLSk5fd0U1X25FVnlrekcwbGxmOXBTc3k1OVZKX3VtUDFDc2JQX2VsX0stNmJaTHV6YUVDcUotMmN6?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FfZER4WnlhS1QwaUZlaGJFQ1czTmJFN2tTQW94Qko5TVVydWpUZ2k4WW9qcGdEYnBFaHhWaXJQN3k0NUJXVzRGdEZEU1RPdl91RmdLRzIxRGJEcF9DVW9uVnBQX2tDU1gtTEdpUUZueDlCZE5aNmE2Y2pLYTJsY1FTUkEyTmlpM2lyT2VPendLUzJ6U2dXY9IBngFBVV95cUxOejcxd2NaZ1NmVG5Ub1FFQUZqVUJaNWVEdGlXbXBjYUFiN0dTaWFjN3M0akw4enYyZjMxWU5GM3hxM19aRWtPV2NmVHgzRnVuYUw5MHAxTkVXSjJ0dzI4SlBDTS01bkhpNi1jOHozckxkUzVWSkl3QjhCbVl0TkZvbGdXTEhKTklDSm0xQ0hvemZMeW1GQk55akQ3M2Jkdw?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa aprova o Hyrnuo, da Bayer, para câncer de pulmão com mutação no gene HER2 - Agora RN",
+      "fonte": "Anvisa",
+      "data": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nZTJ1UERWVnVXZ01MdmpudUFJM0pOclQ4Sm96cDdmNFhQemdya2NjZWFORmhDZmFQRGYxalpsVjViQzRXVHpRV2dFTFRob2F2MGItaHVMYkVzYWtBX2ROb0hLcEFOWm1yemthbUZ4d0lHZF9Ndmx4OA?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1265,15 +1272,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHdNaXBHdklkY0pvNGFyOG8tVU1xWlB2emRsb190RUNmWDMteUVScDkyT1ZVOExkUnA3Xy1aODZRVTlvVjVESmE2VFVkT1hjM0hCR2phbUlvOWZQaXFwTWhSWkdGSEtxMXNwVnJYcGFwUVlPQzQ2bVB0bjNxSlNYQ3JYMXFxUHQxbTBCZThEUWw5ZXlWXzdCUDNpTXNBVzI3?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Justiça mantém obrigação do Estado de fornecer medicamento oncológico não incorporado ao SUS a idoso - Bom Dia Advogado",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFRLeGlaUXAyZ1ZkOEc5ZGVIYnMzLXRWVGo5c0I0R052UHZTYXoxWTJJTi1PZ1NpTVBxVzFJWk5aekNnWmF6YXBWWUlpTktmSHhJOGtjaHV2V1dnTlpWX1YtaGpZRms3OWxuYXZJUDR3c3ZmU3lnVEVEQlJTZVhFZmVaNkJnVlhkOFJHdWk2czRzV3NQdDEwU1RhZ0dBczJJSnBGSQ?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "ALTO",
       "origem": "auto"
     },
     {
@@ -1313,73 +1311,10 @@
       "origem": "auto"
     },
     {
-      "titulo": "Novo Medicamento da Bayer para Câncer de Pulmão É Aprovado no Brasil - Forbes Brasil",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblRoLWFINHJnejFKUkVPc2xPb0NEQU9mUGVyZk84NGtUOHM4bUFNM3ZrN2tNVkVPZEFLTGlZT2RaQ2hwemFzT2R2V1Q5MGJtMzVYVDRNazJOYUhmQWgxVDRjNkhqUzVyRUtJR212SzhaMnVWQS0yeGlPTF95eXpwWk00V3lKTWU3WDREOUFPVHRabnNhZlFCNVdCOHQzM0N2WDY2QVcwcXhsMmlkQlhKWGpB?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
       "titulo": "Anvisa aprova registro de medicamento para tratamento de câncer de pulmão - Rádio Metrópole",
       "fonte": "Anvisa",
       "data": "2026-11-30",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaWxyYUNaWlVtMmQtZGNUdmx6bFpXZUROTDk5MVhjUE1SaFExYWlVZTBUTTFyWGFGRERRblJRVXB5U3VOOGVaNDJrcy0xS0x5bnQ5ZldFS1ZUb3RjTkRpWEszaUhuaGVWWlVaUUJyaTN2M1dXTXZJNUFBcmtxQUE2a2dLMjU4NDY1eUR5dkFXeGJDQXlTVkdXcGphRVlDSnhCaklxUTNiRVpBWXRDWmxzRTJRbGc4QVVSdnhEUW1B?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Anvisa aprova medicamento da Bayer para tratamento de câncer de pulmão - Rádio Itatiaia",
-      "fonte": "Anvisa",
-      "data": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDktM0JOb3FRTHRrNFFkaUowQVdmanFzOWFpS3BYWEtOWjBVLUY1b2JJTjVyVndnbkhMdkFhdUhYanlPb0JiQ3Y0bmZOM2daWUxGSWQ4ZnZacmVidWszdEdXcnNJZHpPeGduWUY4UFVjQnZRMDZUV3JRRWoyVmdTbVlXNXpWZHNkNklWX1BZem9janVGWm5kQ3ZzZkZjQTFubW5YMkVJRkg?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Anvisa aprova registro de novo medicamento da Bayer para tratamento de câncer de pulmão - RedeTV!",
-      "fonte": "Anvisa",
-      "data": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmduc05FXy1pN0FyVHNsbENyOTU5R2ZJTDNacFNDZld0d284ZkNtWWZTV3NMYUtiWjhuSnRzdjctRzM2bXRPVDdyenlVdEVNajdSWHZnb2tobmZtSjIwbXFuell1LXhiRVFVWmVUUC1BTDM1dWZKNnBKMTBXekFRMkRHdlpyTUJLQmxPMXVLeGhvcGdST216WDRQU1Q3VU1aNWNnYUpXMnJ2UjdhZExuUWxEX3lUVjRBelROYjRPd9IB1wFBVV95cUxOdEprN2hicXpXaGZBTFN0c0NKejlfejgzRmk0Z2JLdEJVN2NPTGlFYmMweEMtekowTWFqVXh6RFFXMkRGak81SkpGYWtGSTBZQTlBOVdSX01GU3J6UWpBZENWaGFwaVMwWXZZdWJhaUVHQlBUZE50X3NfVE9fOEZLaUlGaVExbWFkamp6ZGxIWFJFRU9ncnZvd2tCTlI2cWtJZmRtWWdXdEx0a05QZVY5dXN1MWJzdmdsWmliajZ5NGliNVd0bkxpbHhtU2puRUR6cXpRNnBkRQ?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "MPF, MP/AL e DPU cobram atendimento a pacientes na fila da oncologia em Alagoas - Ministério Público Federal",
-      "fonte": "Ministério da Saúde",
-      "data": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMVpBdzFqTzNvTlZjb2lYRnItN0lBRXpENmRvYzhxTXdjUXRNeFpkU0xOaS0tV3FpT25Td1p1cE5Hd3dhSjRDbWpmdTc5NlBhVlZrSlhiQW1HYjBValdCSDQtd2VtYm1pSWU5cUJDV2hNd21NLWhZWEdSeS1QRUxkeVljUmZ4dWUyYnJpMWo1bFFyaGtyVW1SUnBYcmhHdFBtSV9oOHNEc1BwUk1Gbl9sMnZualM2bUtaQnJ5bzBZSWJFWjhQRlJROTdB?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Fila da oncologia em Alagoas tem espera de mais de 227 dias; órgãos dão prazo de 15 dias ao Estado - AL 102",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRzF0Z0daVEhPZ05Obi1kejhyOUozVlZmQ1UyaURNbVJqT3M0akVYZDlHZ0JIRzJYUENSeHlHM0JnemNxRF8tWG5waTZCQjVsQU5LTGttWWY2bDFzclpUOFF2SHpNQUxWQWFXUnZfSGVadlZmX0ZTUU9aSkZhOWIwWThuMW5GeWIwMVV3VFdGNVNhTDFpdjdLY0V1dEEwMmx3LVlLSFE2dWpKYUQ3WUdoYkpjMFpDOEx3THRCa2pja1BBUmJoV2tWaEdySTRDYi1HeVM0?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Anvisa aprova novo medicamento para câncer de mama e aumenta tratamento contra câncer de bexiga - Brasil Fora da Caverna",
-      "fonte": "Anvisa",
-      "data": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUG1yYm04RnRweGNxNmIweF9zTVVha2hwTUl5VWFuWnJJTjg0NlBmOS1oU0k1bHo2OEQxTmI1eUh3bnlUa29fSndhYl90cW8tU1BqX0ZIS0xaSlhWYnZkRkdHQlduNzNaOUlNcEYwNUlXeG5hM3ZCbkxnMW9rNkRjZGR6Vm9nNFAxZWx5WGJpS0lpZzFWQ1pBVDZORnl4Z1ByU2haMjBLT18xSVA3NkhxN2w3YUZ0ZzF3RGxsMkVIeDlvYkZoRjVrU3BPOA?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Anvisa aprova novo medicamento contra o câncer de mama - Diário da Capital",
-      "fonte": "Anvisa",
-      "data": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEZERkNJOFB4aWJ5N3poOV9QTVdoSW1GdVVXM3FIazByM1VFR1lZcDN2RTh4SEJ0bS14MVlsNUV4R0luUy1td1lTMmJOQlo4RE9zUXJkaElzanVwN3JGTnpxNXJ0b0RubmZTbldWMW1FR3NielJyZ2xVSzlQbUF3WGdoWFpkcjlLZnc4Si1CR0tVVDAtMU9j?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1403,10 +1338,73 @@
       "origem": "auto"
     },
     {
-      "titulo": "Anvisa manda apreender medicamentos falsificados para tratar câncer - Agência Brasil",
+      "titulo": "Anvisa aprova medicamento para tratamento de câncer de mama inicial e grave - CNN Brasil",
       "fonte": "Anvisa",
       "data": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnNxeHd6TkV6Z1BMSTUzTzZxRVdJRDlzcldrU0lhVFQ2S3FUN3RsS09lZG9OczBqQXZGa0VHMU1nN21Da1h3U3M4WXlhbU9yakhkQzgzYkpFMzNIQ0Q2UlJkZEpnR1dqOWtXS0N1SlVRNEJXNlNFUmUzeUN5eWJsQVNjNklSREZ1X25SbnRINjREeWs3cXUwSUNpQjQ1UThTbl9jdllRN0ttVkNkWl9rUmdOdDBpcTJtcy1KX2lkZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWRWdzh3bjB3S21uSTI1SVBoRmNCSzdWU1JSZjRQeE5zWEFLYU16OEtQS0NDbXlrOWhfcEtwc1FOWFFocjZESlQtZE00SzVsWE4tQnBrUGRVd0FrSGttaDFkOUhSeHNGbnd4YTFYdzA2bXpKbmNHN0lkV2xWa3lOUmx3eWZGWFY2RzlmV2Jhc1R2dlYzaVI4VGJNekpwSVJObEtnZWkxODNRaFpoZVh3Rw?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa manda apreender medicamentos falsificados para tratar câncer - CartaCapital",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1lOQVp3M1ZRbE00Zks4aE1Pd2x0RFlhNy1BT3BPaTlSZlhfX3E5Q0JLSU1zU3dmYnZCZG1UcS1fS2lrNGxyUkNGY1ZGX1V2YlVBN2MyZXR2Ni1Fd2lPMmZnQVlnVUl5dUVxQnBXdVRQWl8yRWMwZG5IR21CMC1yMHdFWEdieVBQcUE2Sjl2bkREY01NaVFtZkFwUzdvZ05vLXZ4VktZaVBUUQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Como age o novo medicamento aprovado pela Anvisa para tratar câncer de mama - G1",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ24zX3ZHalV0MTF6MGZDLVRrTjJGQUZuZlZhMzU5dVZ4UVc4VXR2bmRIOE94V1czVmVrSkdodm83V0VsTXc0Zm1iTXlpbGxKaW95aUd0eVhHbnpORWVWbnV6Nm9GTmVGRHRFa0k3dzQyVndyR3VVdU9jMEVnanIxUXQ0TWg1LWtkaUItbWlkekoxaTU1cWJEcTU5SmNFVTNwazFXNTR0LTRBTjE3YVdNT3NFMEdqVmJ6N2ctTTRmWEFMSDdxeHfSAdQBQVVfeXFMTUk3VDRwSFRubHhrYWo2LW56emVGeC1wRWszVkU2bElnd0tjMW5QQS15eXg0bTA4ZHdKblVCV0tDT0prdS1kRUR1Mm0xZEItTVJYbC1SS0lMTkZ6Ny1pYkJhUzdMQUxOMzlUaUU4OHVFZGV0LVlLTHRpOEtwVDZfNVUxRWNnc0pQT3ZMU19CTXphNnlWLThUNjhlOHF2WEo2Mm9lRlZjY1pkZkFTa2lRMVlsdC1xeEktSlVzZ2k3NUJuTlVtZ0lqcVhuNTYyNzlDZlJDRHA?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Como funciona o Hertuzo, medicamento aprovado pela Anvisa para tratar câncer de mama - Exame",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORWpHSzBUcW44UjF0S1JXb1VqNjRRMWZISWQwWk1VVTJ1LUttZTU5YXpQYTFzQzZta1dpNlpYV2FUdnE2ZEdrR3djQzNXRHRGTXoyTEFieUx3THFiZTFTdXhCdUpMLXlZR016aWJpTnJFR0lJSFkwYU1rVExoc0d6TlFwdG9KMHFDajhEQzNrYzZzRDVINS1Fc3VITmZSOTdTeTdIWDZmRzhsNHFfVWRR?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa manda apreender 4 lotes falsificados de remédios contra câncer - Poder360",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3RGMkVxajNVWWRlSWM1VnVXaUE3T3A4a29sdlQ5dk4zZWxQb3hIMzNhNzVCWDlsZ3ZyRWJPNjczSmRPRlBROUg4dWFPd0dNOEt4cTJzMGhNeWdVYW9OY0w3RE96dU9HVDloUXB6QzI0MVBQSFFYUFpFaG9MY2t2M0VHMDNXVTFCMTMwZy1QVm0xcWJubUtoX3hQM1QzdzlOemVia1pQV1VOd1JNTjU4?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa manda apreender remédios irregulares contra câncer - SBT News",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFAtMWp6Z0lWTkI5bE9ZVFdieDEtU0oxLXo4UHIydGp5bUhvWnJJdFVIbzFqeko4MGxLRktPZ2VLWC1SWW1YMmdDT0hYYVlUaHV4VExCcUozSFJRQUI3VFYzMnJ6NXlpa2Z1ZWx4dTdBRjVNektESkdaZ3loSnpvdFBQcGlpRzFCNTRCZmZCbmVXbGFtaWFtMHhJSXBrWDQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa apreende medicamentos contra câncer e proíbe venda de anabolizantes sem registro - Portal O Dia",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNEhoZzZQTlFDSFdNTWg2cV81NWhwS1E4VmlkUHdmb291TjYxeGNDeGJtcnFKM3BuWEpDUnlpUUR1aFNPcUJfUTN4V3RLMk93ZDd0dmRBYm11dEVRR3VPZFRCLUhfNDhZbThLOFVYckVDUDFRajZXeGdFYlNHZnZMX0F0ZjdPSF9NbVRGb2otSHlseGNsOEN1V3JJcnI5Q0NpOEZ1NkZ4U2NvR294a3RyUGlHVmNOemVjVDNKZmx4M2ZsRFFQbXh0TWJwSkM1RVVnaWtkbVRTdw?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa proíbe anabolizantes sem registro, medicamentos falsificados e suplementos sem procedência; veja produtos - G1",
+      "fonte": "Anvisa",
+      "data": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObmZmVlc4Y0J0S1FuNlRyUlBlQ0lRV2tZX3RCQ2pRR3VpVzRHbVpTX0ZHRmxQYWtVZzdFaXZIUk5PVlNtNVp4S2NhRUZxSmVqWUs4c2xuWXV6X09NOXAzbExDQXU5NVJ6TDM2V2NzR29EMFNlbWVtMnpqd3lXclM1VjJacElDSGpicEpETVZWdVNDUU5HaGVtZHkwaGVXOUdfSk1zUl83MmxYOEFXalZTMG9VUFVlR3Z2bXl0Ny04OURrSUZ4TzF3YU9BQkd6cEdGSHc4dHVMVEI5NnBrSThaOGZEVGxYT3FWbk9ZV3FVZkViRzhK0gGDAkFVX3lxTE52VGhUS19lNk01NjVPUFkxa3FidUt2eVVQdEkwSUp1UmNBQkZqYjFfbklqZDVzUDA2TlhkR2dJSVdzTjhHcEhBRXFySTFscDZXUVB1OHVUdTJjVTlqUkhTSm1IUEgtbHJ3NW9HdHlfNTlVcU95endfQXdOemhhZUtGN0lyN1dTc3BKdVE2bl8xNjBIdmpTOFRaaFZhdEVZTENCRU5MZUlwbE03S1d5XzlxN1dBMTJtaXYyYmlJZUlnV1ZJNllES0pjOE5GTlk4Y01NbFRpSGhGSDY4UHZYb2pQN1VhakZkaTVfcTF0STlnTWdiWVMtZ05MR3Z4a1M1QkdOM2s?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
