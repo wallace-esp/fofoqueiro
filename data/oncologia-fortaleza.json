@@ -5,12 +5,12 @@
   "segmento": "Oncologia",
   "cidade": "Fortaleza",
   "estado": "CE",
-  "atualizadoEm": "2026-12-07T22:35:17.314Z",
+  "atualizadoEm": "2026-12-07T23:28:01.582Z",
   "ultimaExecucao": {
-    "mode": "daily",
-    "em": "2026-12-07T22:35:17.314Z"
+    "mode": "weekly",
+    "em": "2026-12-07T23:28:01.582Z"
   },
-  "proximaAtualizacao": "notícias/leis diárias",
+  "proximaAtualizacao": "concorrência semanal",
   "noticias": [
     {
       "veiculo": "Google News",
@@ -1424,30 +1424,56 @@
   "termosBusca": [
     {
       "termo": "oncologia Fortaleza",
-      "indiceInteresse": null,
-      "volume": null,
-      "incremento": null,
-      "tendencia": "indisponível",
-      "serie": [],
+      "indiceInteresse": 0,
+      "volume": 0,
+      "incremento": 0,
+      "tendencia": "estável",
+      "serie": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "geo": "BR-CE",
-      "status": "indisponivel",
+      "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": null,
-      "confiabilidade": "SEM_DADO",
+      "coletadoEm": "2026-12-07T23:27:06.278Z",
+      "confiabilidade": "BAIXA",
       "url": "https://trends.google.com/trends/explore?q=oncologia%20Fortaleza&geo=BR-CE"
     },
     {
       "termo": "tratamento de câncer Fortaleza",
-      "indiceInteresse": null,
-      "volume": null,
-      "incremento": null,
-      "tendencia": "indisponível",
-      "serie": [],
+      "indiceInteresse": 0,
+      "volume": 0,
+      "incremento": 0,
+      "tendencia": "estável",
+      "serie": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "geo": "BR-CE",
-      "status": "indisponivel",
+      "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": null,
-      "confiabilidade": "SEM_DADO",
+      "coletadoEm": "2026-12-07T23:27:06.278Z",
+      "confiabilidade": "BAIXA",
       "url": "https://trends.google.com/trends/explore?q=tratamento%20de%20c%C3%A2ncer%20Fortaleza&geo=BR-CE"
     },
     {
@@ -1477,8 +1503,8 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=quimioterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
-      "motivoFalha": "indisponivel"
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
+      "motivoFalha": "sem-interesse-detectado"
     },
     {
       "termo": "radioterapia Fortaleza",
@@ -1507,13 +1533,13 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=radioterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
-      "motivoFalha": "indisponivel"
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
+      "motivoFalha": "sem-interesse-detectado"
     },
     {
       "termo": "ICC Fortaleza",
-      "indiceInteresse": 10,
-      "volume": 10,
+      "indiceInteresse": 54,
+      "volume": 54,
       "incremento": 0,
       "tendencia": "estável",
       "serie": [
@@ -1528,17 +1554,14 @@
         0,
         0,
         0,
-        10
+        54
       ],
       "geo": "BR-CE",
       "status": "ok",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-11-23T21:48:31.761Z",
+      "coletadoEm": "2026-12-07T23:27:06.278Z",
       "confiabilidade": "ALTA",
-      "url": "https://trends.google.com/trends/explore?q=ICC%20Fortaleza&geo=BR-CE",
-      "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
-      "motivoFalha": "indisponivel"
+      "url": "https://trends.google.com/trends/explore?q=ICC%20Fortaleza&geo=BR-CE"
     },
     {
       "termo": "Oncoclínicas Fortaleza",
@@ -1560,17 +1583,17 @@
         0,
         0
       ],
-      "geo": "BR",
+      "geo": "BR-CE",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-11-30T22:59:25.339Z",
+      "coletadoEm": "2026-12-07T23:27:08.965Z",
       "confiabilidade": "BAIXA",
-      "url": "https://trends.google.com/trends/explore?q=Oncocl%C3%ADnicas%20Fortaleza&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=Oncocl%C3%ADnicas%20Fortaleza&geo=BR-CE"
     },
     {
       "termo": "CRIO Fortaleza",
-      "indiceInteresse": 84,
-      "volume": 84,
+      "indiceInteresse": 89,
+      "volume": 89,
       "incremento": 0,
       "tendencia": "estável",
       "serie": [
@@ -1585,17 +1608,14 @@
         0,
         0,
         0,
-        84
+        89
       ],
       "geo": "BR-CE",
       "status": "ok",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-11-02T19:53:00.046Z",
+      "coletadoEm": "2026-12-07T23:27:08.965Z",
       "confiabilidade": "ALTA",
-      "url": "https://trends.google.com/trends/explore?q=CRIO%20Fortaleza&geo=BR-CE",
-      "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
-      "motivoFalha": "sem-interesse-detectado"
+      "url": "https://trends.google.com/trends/explore?q=CRIO%20Fortaleza&geo=BR-CE"
     },
     {
       "termo": "hospital oncológico Fortaleza",
@@ -1624,7 +1644,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=hospital%20oncol%C3%B3gico%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1654,7 +1674,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20de%20mama%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1684,7 +1704,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20de%20pr%C3%B3stata%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.983Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1712,7 +1732,10 @@
       "fonte": "Google Trends",
       "coletadoEm": "2026-11-30T22:59:28.736Z",
       "confiabilidade": "ALTA",
-      "url": "https://trends.google.com/trends/explore?q=bi%C3%B3psia%20Fortaleza&geo=BR-CE"
+      "url": "https://trends.google.com/trends/explore?q=bi%C3%B3psia%20Fortaleza&geo=BR-CE",
+      "stale": true,
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
+      "motivoFalha": "sem-interesse-detectado"
     },
     {
       "termo": "imunoterapia Fortaleza",
@@ -1741,7 +1764,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=imunoterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.984Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1767,7 +1790,7 @@
       "geo": "BR-CE",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-11-30T22:59:28.736Z",
+      "coletadoEm": "2026-12-07T23:27:11.658Z",
       "confiabilidade": "BAIXA",
       "url": "https://trends.google.com/trends/explore?q=PET%20scan%20Fortaleza&geo=BR-CE"
     },
@@ -1796,7 +1819,10 @@
       "fonte": "Google Trends",
       "coletadoEm": "2026-11-30T22:59:28.736Z",
       "confiabilidade": "ALTA",
-      "url": "https://trends.google.com/trends/explore?q=medicamento%20oncol%C3%B3gico%20SUS&geo=BR-CE"
+      "url": "https://trends.google.com/trends/explore?q=medicamento%20oncol%C3%B3gico%20SUS&geo=BR-CE",
+      "stale": true,
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
+      "motivoFalha": "sem-interesse-detectado"
     },
     {
       "termo": "plano de saúde oncologia Ceará",
@@ -1825,7 +1851,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=plano%20de%20sa%C3%BAde%20oncologia%20Cear%C3%A1&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.984Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1855,7 +1881,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=onco%20Cear%C3%A1&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-11-30T22:59:33.984Z",
+      "ultimaTentativa": "2026-12-07T23:27:18.541Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1878,12 +1904,12 @@
         0,
         0
       ],
-      "geo": "BR-CE",
+      "geo": "BR",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-11-30T22:59:31.481Z",
+      "coletadoEm": "2026-12-07T23:27:16.039Z",
       "confiabilidade": "BAIXA",
-      "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20infantil%20Fortaleza&geo=BR-CE"
+      "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20infantil%20Fortaleza&geo=BR"
     }
   ],
   "concorrentes": [
@@ -1897,27 +1923,18 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:33.985Z",
+          "coletadoEm": "2026-12-07T23:27:18.543Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
         },
         "interesseTrends": {
-          "valor": 100,
-          "serie": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            100
-          ],
-          "fonte": "Google Trends",
-          "coletadoEm": "2026-11-30T22:59:34.209Z",
-          "confiabilidade": "MEDIA",
-          "evidencia": true
+          "valor": null,
+          "fonte": null,
+          "coletadoEm": null,
+          "confiabilidade": "SEM_DADO",
+          "evidencia": false,
+          "motivo": "Trends vazio para marca"
         },
         "googleMaps": {
           "valor": null,
@@ -1961,11 +1978,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
-          "diff": 0,
-          "pct": null,
+          "diff": -1,
+          "pct": -100,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -1984,7 +2001,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:38.517Z",
+          "coletadoEm": "2026-12-07T23:27:22.979Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -1995,7 +2012,7 @@
           "coletadoEm": null,
           "confiabilidade": "SEM_DADO",
           "evidencia": false,
-          "motivo": "Trends vazio para marca"
+          "motivo": "Sem interesse detectado no período"
         },
         "googleMaps": {
           "valor": null,
@@ -2039,7 +2056,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2060,29 +2077,26 @@
       "googleMapsUrl": null,
       "indicadores": {
         "mencoes30d": {
-          "valor": 0,
+          "valor": 1,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:42.857Z",
+          "coletadoEm": "2026-12-07T23:27:27.371Z",
           "confiabilidade": "ALTA",
-          "evidencia": false,
-          "exemplos": []
+          "evidencia": true,
+          "exemplos": [
+            {
+              "titulo": "Teleoncologia pediátrica busca agilizar investigação de casos suspeitos de câncer no Ceará - A Notícia do Ceará",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDFQeG94Nm9xekd6WWxVSHZHRjZaeGtIVUgwNk93bmUxSWUtT3NVRkJ3ek5Xd0RwdDQ5OThhM25yVnJyamZfN1ZHSC1NOTFOVGdBNVVIcXdMNUY2ZUdnbXlpbl9NR25pR2hoSXFqTUVLRlEyZjhBbGlCbWFMLUZsMWRTNUNrWGVOVEVtcUJkcUZLVUM5RzZTWGdrVXBTajlSWUJzbFdxcDRDYW5IdEFqN2FpTjktamtPNjlmUzRybw?oc=5",
+              "data": "2026-12-03"
+            }
+          ]
         },
         "interesseTrends": {
-          "valor": 0,
-          "serie": [
-            0,
-            0,
-            0,
-            0,
-            54,
-            0,
-            0,
-            0
-          ],
-          "fonte": "Google Trends",
-          "coletadoEm": "2026-11-30T22:59:43.020Z",
-          "confiabilidade": "MEDIA",
-          "evidencia": true
+          "valor": null,
+          "fonte": null,
+          "coletadoEm": null,
+          "confiabilidade": "SEM_DADO",
+          "evidencia": false,
+          "motivo": "Trends falhou: Unexpected token '<', \"<html lang\"... is not valid JSON"
         },
         "googleMaps": {
           "valor": null,
@@ -2126,11 +2140,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
-          "diff": -1,
-          "pct": -100,
+          "diff": 0,
+          "pct": 0,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -2147,16 +2161,21 @@
       "googleMapsUrl": null,
       "indicadores": {
         "mencoes30d": {
-          "valor": 1,
+          "valor": 2,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:47.175Z",
+          "coletadoEm": "2026-12-07T23:27:31.689Z",
           "confiabilidade": "ALTA",
           "evidencia": true,
           "exemplos": [
             {
-              "titulo": "Trabalhador morre após cair de estrutura de evento natalino no Centro de Fortaleza",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/26/trabalhador-morre-apos-cair-de-estrutura-de-evento-natalino-no-centro-de-fortaleza.ghtml",
-              "data": "2026-11-26"
+              "titulo": "Sebrae Comunica apresenta avanços do empreendedorismo Centro-Sul",
+              "url": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/07/sebrae-comunica-apresenta-avancos-do-empreendedorismo-centro-sul.ghtml",
+              "data": "2026-12-07"
+            },
+            {
+              "titulo": "Saúde: Dezembro Laranja reforça prevenção ao câncer de pele Campanha nacional alerta para a importância do diagnóstico precoce e dos cuidados diários contra a radiação solar; médico do CRIO destaca os principais sinais da doença e orienta sobre me - Portal Terra da Luz",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlZZWUFPaVYwUThnenNvZVRmMzJ1T1hQeTRwVW52VUdYNk5KLTBEMGpnU1Q5OFA1YUJuUm1VQzRRbUNjX1pVR1poQ192b1BIOEVaYlVBaFJUbHl2VFZRbkFvQ0VMeXJBT1c1ZTMwV2JRMW8xWEFrQ29wZG1NN1NXQ3MzazdNemdoOFNVbGtuNWZ2VDZyYmJ0T0M1YjVjSUtTc3BV?oc=5",
+              "data": "2026-12-03"
             }
           ]
         },
@@ -2166,7 +2185,7 @@
           "coletadoEm": null,
           "confiabilidade": "SEM_DADO",
           "evidencia": false,
-          "motivo": "Sem interesse detectado no período"
+          "motivo": "Trends falhou: Unexpected token '<', \"<html lang\"... is not valid JSON"
         },
         "googleMaps": {
           "valor": null,
@@ -2210,11 +2229,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
-          "diff": 0,
-          "pct": 0,
+          "diff": 2,
+          "pct": null,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -2233,7 +2252,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:51.498Z",
+          "coletadoEm": "2026-12-07T23:27:35.918Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2244,7 +2263,7 @@
           "coletadoEm": null,
           "confiabilidade": "SEM_DADO",
           "evidencia": false,
-          "motivo": "Trends vazio para marca"
+          "motivo": "Trends falhou: Unexpected token '<', \"<html lang\"... is not valid JSON"
         },
         "googleMaps": {
           "valor": null,
@@ -2288,7 +2307,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2309,26 +2328,21 @@
       "googleMapsUrl": null,
       "indicadores": {
         "mencoes30d": {
-          "valor": 2,
+          "valor": 1,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T22:59:55.769Z",
+          "coletadoEm": "2026-12-07T23:27:40.153Z",
           "confiabilidade": "ALTA",
           "evidencia": true,
           "exemplos": [
             {
-              "titulo": "Fetos de gêmeos foram incinerados sem autorização da família em hospital do Ceará; funcionários são afastados",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/25/fetos-de-gemeos-incinerados-hospital-do-ceara.ghtml",
-              "data": "2026-11-25"
-            },
-            {
-              "titulo": "Fetos de gêmeos que morreram durante a gestação desaparecem após parto em hospital no Ceará",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/25/corpos-de-gemeos-que-morreram-durante-a-gestacao-desaparecem-em-hospital-no-ceara.ghtml",
-              "data": "2026-11-25"
+              "titulo": "Foragido da Justiça é preso após alerta de sistema de reconhecimento facial de hospital em Fortaleza",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/03/foragido-da-justica-e-preso-apos-alerta-de-sistema-de-reconhecimento-facial-de-hospital-em-fortaleza.ghtml",
+              "data": "2026-12-03"
             }
           ]
         },
         "interesseTrends": {
-          "valor": 95,
+          "valor": 56,
           "serie": [
             0,
             0,
@@ -2337,10 +2351,10 @@
             0,
             0,
             0,
-            95
+            56
           ],
           "fonte": "Google Trends",
-          "coletadoEm": "2026-11-30T22:59:55.961Z",
+          "coletadoEm": "2026-12-07T23:27:40.300Z",
           "confiabilidade": "MEDIA",
           "evidencia": true
         },
@@ -2386,14 +2400,18 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 1,
-          "pct": 100,
+          "pct": null,
           "diasEntre": 28
         },
-        "interesseTrends": null,
+        "interesseTrends": {
+          "diff": -23,
+          "pct": -29.1,
+          "diasEntre": 28
+        },
         "gmnAvaliacao": null,
         "gmnReviews": null,
         "instagramFollowers": null
@@ -2407,31 +2425,21 @@
       "googleMapsUrl": null,
       "indicadores": {
         "mencoes30d": {
-          "valor": 4,
+          "valor": 2,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T23:00:00.196Z",
+          "coletadoEm": "2026-12-07T23:27:44.571Z",
           "confiabilidade": "ALTA",
           "evidencia": true,
           "exemplos": [
             {
-              "titulo": "Amigos e irmã tentaram contato com jovem de 16 anos antes de saberem que ele havia sido morto pelo pai, em Fortaleza",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/amigos-e-irma-tentaram-contato-com-jovem-de-16-anos-antes-de-saberem-que-ele-havia-sido-morto-pelo-pai-em-fortaleza.ghtml",
-              "data": "2026-11-29"
+              "titulo": "Candidata a miss achada morta em Fortaleza estava há dois dias sem contato com a família",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/07/candidata-a-miss-achada-morta-em-fortaleza-estava-ha-dois-dias-sem-contato-com-a-familia.ghtml",
+              "data": "2026-12-07"
             },
             {
-              "titulo": "Pai que matou filho e baleou ex fugiu após crime ao coagir dono de lava jato em Fortaleza",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/pai-que-matou-filho-e-baleou-ex-fugiu-apos-crime-ao-coagir-dono-de-lava-jato-em-fortaleza.ghtml",
-              "data": "2026-11-28"
-            },
-            {
-              "titulo": "Saúde masculina: 10 hábitos que ajudam a reduzir fatores de risco para o câncer de próstata - O POVO",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGdHSlNvY2VpY3E5WWk0MGRYUHh3TDNpQnlHOGdmRnJBTWFDV0l5eGNXd0pvaldKNUNWalhVMzBlY0h3SjdQaFFhLVJ0TlVMNDBJdWJGUGJZMzhUazhDRHhxSENDWkFtZHpCbmFQMXZSM1JHTUlkRTFfUUhUa3JRTktwY18yekJHWlJRN2lvbFZaVFZwNkJ3eEhTNkN0YTdSSHA4MnVoZ0tDZ2piU0wwV3BjZGJhMGhkSy03V3A0Q1RGQktXYTJFYktlRXk4RGcxYy16bThJaDY1SWhPdUxLaQ?oc=5",
-              "data": "2026-11-25"
-            },
-            {
-              "titulo": "Aliança, brincos e frustração: o que se sabe sobre eliminação de candidatos em concurso público no Ceará",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/25/alianca-brincos-e-frustracao-o-que-se-sabe-sobre-eliminacao-de-candidatos-em-concurso-publico-no-ceara.ghtml",
-              "data": "2026-11-25"
+              "titulo": "Caminhonete desce ladeira de ré e atinge duas mulheres em moto no Crato; veja vídeo",
+              "url": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/03/caminhonete-desce-ladeira-de-re-e-atinge-duas-mulheres-em-moto.ghtml",
+              "data": "2026-12-03"
             }
           ]
         },
@@ -2485,11 +2493,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
-          "diff": -1,
-          "pct": -20,
+          "diff": -3,
+          "pct": -60,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -2508,7 +2516,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T23:00:04.477Z",
+          "coletadoEm": "2026-12-07T23:27:48.835Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2519,7 +2527,7 @@
           "coletadoEm": null,
           "confiabilidade": "SEM_DADO",
           "evidencia": false,
-          "motivo": "Trends vazio para marca"
+          "motivo": "Sem interesse detectado no período"
         },
         "googleMaps": {
           "valor": null,
@@ -2563,7 +2571,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2586,18 +2594,27 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T23:00:08.862Z",
+          "coletadoEm": "2026-12-07T23:27:53.103Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
         },
         "interesseTrends": {
-          "valor": null,
-          "fonte": null,
-          "coletadoEm": null,
-          "confiabilidade": "SEM_DADO",
-          "evidencia": false,
-          "motivo": "Sem interesse detectado no período"
+          "valor": 7,
+          "serie": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          "fonte": "Google Trends",
+          "coletadoEm": "2026-12-07T23:27:53.191Z",
+          "confiabilidade": "MEDIA",
+          "evidencia": true
         },
         "googleMaps": {
           "valor": null,
@@ -2641,7 +2658,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2664,7 +2681,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-11-30T23:00:13.148Z",
+          "coletadoEm": "2026-12-07T23:27:57.366Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2675,7 +2692,7 @@
           "coletadoEm": null,
           "confiabilidade": "SEM_DADO",
           "evidencia": false,
-          "motivo": "Sem interesse detectado no período"
+          "motivo": "Trends vazio para marca"
         },
         "googleMaps": {
           "valor": null,
@@ -2719,7 +2736,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-02 → 2026-11-30",
+        "periodo": "2026-11-09 → 2026-12-07",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2737,22 +2754,6 @@
   "fontesLegais": [],
   "oportunidades": [
     {
-      "titulo": "Adequação regulatória — Anvisa determina apreensão de quatro lotes falsificados de Darzalex e Imbruvica,",
-      "descricao": "Ato de impacto ALTO por Anvisa. Rodada com jurídico e comunicação para adaptar materiais e contratos.",
-      "tipo": "adequacao-regulatoria",
-      "prioridade": "ALTA",
-      "sinais": [
-        {
-          "fonte": "Anvisa",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblVuU0ZnNEZsQUR2VE0tN0JPQU5mX3QzME56SGY1aDJrS2dOZTN0YThLNHVYdGl3eHlKOXhaSXJOZzM5R2NnOGd3cVprcjZzbXVNeXIzOWUyZkJ6VlNWbGRvb0FpeGdMc1RyQlFTdWVyYjhaNFpfMEVsa0pxb00zU3ppVEhaWVlWcTY2d1YyU3F6Rm1CcDQ3RmttcC1raUpwaWFuc0NOTzVIZG8?oc=5",
-          "data": "2026-11-25"
-        }
-      ],
-      "recomendacao": "Convocar jurídico + comunicação.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
       "titulo": "Adequação regulatória — Jornal Midiamax. . A Anvisa determinou a apreensão de um lote falsificado do med",
       "descricao": "Ato de impacto ALTO por ANS. Rodada com jurídico e comunicação para adaptar materiais e contratos.",
       "tipo": "adequacao-regulatoria",
@@ -2769,85 +2770,15 @@
       "confianca": "ALTA"
     },
     {
-      "titulo": "Adequação regulatória — Anvisa determina apreensão de medicamentos falsificados para tratamento de cânce",
-      "descricao": "Ato de impacto ALTO por Anvisa. Rodada com jurídico e comunicação para adaptar materiais e contratos.",
-      "tipo": "adequacao-regulatoria",
-      "prioridade": "ALTA",
-      "sinais": [
-        {
-          "fonte": "Anvisa",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUhpejVEQlZfQUZTbHBjU1NvY2JsMWVXSHJQU01kZkxMekY1RUxpdjVjbEdRVnQtYTFCYWt2SkN0Mkd4WFRJN3pvRVA0VUI0bFdBWXk4dmZxbzZNaXB1V3BrbmdyZlh6LXRWc1c5aDhFdE9GalIwQnJpMHFXVkp0cUNPT2ZLa1RnbHZqOEU5dmo5dWRRVDVtMG9hbjZpcEdYeDV0M2FrRExIdVZnNHhPQ3h3?oc=5",
-          "data": "2026-11-25"
-        }
-      ],
-      "recomendacao": "Convocar jurídico + comunicação.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
-      "titulo": "Adequação regulatória — Anvisa determina apreensão de lote falsificado de medicamento para tratamento do",
-      "descricao": "Ato de impacto ALTO por Anvisa. Rodada com jurídico e comunicação para adaptar materiais e contratos.",
-      "tipo": "adequacao-regulatoria",
-      "prioridade": "ALTA",
-      "sinais": [
-        {
-          "fonte": "Anvisa",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2dWNTdJdVljNVd1cGp1ME1SVGUzenJPNWZzVFEzd3czUkl6RlNYdlRhRFB5SV8tSllkSjZmUXNaV2tpZmU5UWRWX1d1Zm9KanlHSGkxcXVxeWZJRUdfTlZuY3BlaTBvUzRNdmY1M2FzdzJOOHRrekJUYXpRbV81MlVnNVM0VGhLa3hvQXQzV2tpZ1NHV3hsVlZmSkhqUzk5Q192Y2tFUUwtbUQtY1NUcU9kQQ?oc=5",
-          "data": "2026-11-25"
-        }
-      ],
-      "recomendacao": "Convocar jurídico + comunicação.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
-      "titulo": "Concorrente ativo — ATO Oncologia",
-      "descricao": "ATO Oncologia foi mencionado 4 vezes na imprensa nos últimos 30 dias. Recomenda-se aprofundar análise de conteúdo e monitorar movimentos.",
-      "tipo": "monitoramento-competitivo",
-      "prioridade": "MÉDIA",
-      "sinais": [
-        {
-          "fonte": "clipping-30d",
-          "concorrente": "ATO Oncologia",
-          "mencoes": 4,
-          "exemplos": [
-            {
-              "titulo": "Amigos e irmã tentaram contato com jovem de 16 anos antes de saberem que ele havia sido morto pelo pai, em Fortaleza",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/amigos-e-irma-tentaram-contato-com-jovem-de-16-anos-antes-de-saberem-que-ele-havia-sido-morto-pelo-pai-em-fortaleza.ghtml",
-              "data": "2026-11-29"
-            },
-            {
-              "titulo": "Pai que matou filho e baleou ex fugiu após crime ao coagir dono de lava jato em Fortaleza",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/pai-que-matou-filho-e-baleou-ex-fugiu-apos-crime-ao-coagir-dono-de-lava-jato-em-fortaleza.ghtml",
-              "data": "2026-11-28"
-            },
-            {
-              "titulo": "Saúde masculina: 10 hábitos que ajudam a reduzir fatores de risco para o câncer de próstata - O POVO",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGdHSlNvY2VpY3E5WWk0MGRYUHh3TDNpQnlHOGdmRnJBTWFDV0l5eGNXd0pvaldKNUNWalhVMzBlY0h3SjdQaFFhLVJ0TlVMNDBJdWJGUGJZMzhUazhDRHhxSENDWkFtZHpCbmFQMXZSM1JHTUlkRTFfUUhUa3JRTktwY18yekJHWlJRN2lvbFZaVFZwNkJ3eEhTNkN0YTdSSHA4MnVoZ0tDZ2piU0wwV3BjZGJhMGhkSy03V3A0Q1RGQktXYTJFYktlRXk4RGcxYy16bThJaDY1SWhPdUxLaQ?oc=5",
-              "data": "2026-11-25"
-            },
-            {
-              "titulo": "Aliança, brincos e frustração: o que se sabe sobre eliminação de candidatos em concurso público no Ceará",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/25/alianca-brincos-e-frustracao-o-que-se-sabe-sobre-eliminacao-de-candidatos-em-concurso-publico-no-ceara.ghtml",
-              "data": "2026-11-25"
-            }
-          ]
-        }
-      ],
-      "recomendacao": "Battlecard atualizado + acompanhar tom e frequência.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
-      "titulo": "Janela de posicionamento — Fusão: SUS avalia incorporar novo remédio contra câncer de mama met",
-      "descricao": "Movimentação \"Fusão\" em 2026-11-30. Momento de reforçar mensagens de solidez e diferenciação.",
+      "titulo": "Janela de posicionamento — Investimento: Medicina de precisão redefine tratamentos e atrai investimen",
+      "descricao": "Movimentação \"Investimento\" em 2026-12-07. Momento de reforçar mensagens de solidez e diferenciação.",
       "tipo": "posicionamento",
       "prioridade": "MÉDIA",
       "sinais": [
         {
           "fonte": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjNIcjMwamhjQjhYSFNPVV9xR0VWUEVoUWllc0xMeF8xb3RFWEw4WlRtS2tHSnZ3T2hLQTJ2VGFoeGQ2bEdWc3pGMG93SHhPSE4wYkdJT0JXUW01bDRiU3NjYXd4VFRYNW5tQ25WVlZrbk9DQmZZVi1Sc2ViVWRVRXNMX0JncnZVaU1iZmNrZEtHcFF4NmxTMnJBUjBDbl9GYXBHMlBmdDVsNk4zY2lJNw?oc=5",
-          "data": "2026-11-30"
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTzA5cWVmU2YwRk9BcEFPX2ZDMlpibEx0ZkRkc2RpQjMtRlhGUjRVSExrT0FuWjlFWTRPSnZoZU9KZkVTemhXNGtRWmQyUU02dzNyNjZVZmVVMFI3VVVCQjljRXZIS1B5NDZOQVJicWcyZUxLenAyZjJqOGdrRDVvLVlQalVtb1RyY3Rlc3MyNEJxTC1ub1FsRGlUMFcxendwX3ZYclJtTmxtYjZocW9aS0NsaVdhQS11a3RBZ2R5bDdjRE9xQU02RVR5SVYtQmt6S0piS2hzNFFXeTVuRElqdDhqdm1GbEFZQndpeFV3?oc=5",
+          "data": "2026-12-07"
         }
       ],
       "recomendacao": "Pauta de conteúdo reforçando atributos comparativos.",
@@ -2859,6 +2790,6 @@
   "origem": {
     "motor": "ingest.mjs",
     "versao": "2.1",
-    "mode": "daily"
+    "mode": "weekly"
   }
 }
