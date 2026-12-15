@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-07T23:27:03.532Z",
+  "executadoEm": "2026-12-15T07:10:50.045Z",
   "geoPrincipal": "BR-CE",
   "geoFallback": "BR",
   "termosCarregados": 17,
@@ -46,7 +46,7 @@
         {
           "termo": "ICC Fortaleza",
           "status": "ok",
-          "ultimo": 54
+          "ultimo": 2
         }
       ]
     },
@@ -76,8 +76,8 @@
         },
         {
           "termo": "CRIO Fortaleza",
-          "status": "ok",
-          "ultimo": 89
+          "status": "sem-interesse-detectado",
+          "ultimo": 0
         },
         {
           "termo": "hospital oncológico Fortaleza",
@@ -86,7 +86,7 @@
         },
         {
           "termo": "câncer de mama Fortaleza",
-          "status": "sem-interesse-detectado",
+          "status": "ok",
           "ultimo": 0
         },
         {
@@ -152,15 +152,10 @@
         {
           "geo": "BR-CE",
           "status": "ok",
-          "pontos": 0
-        },
-        {
-          "geo": "BR",
-          "status": "ok-fallback",
           "pontos": 91
         }
       ],
-      "geoUsado": "BR",
+      "geoUsado": "BR-CE",
       "pontos": 91,
       "resultadosPorTermo": [
         {
@@ -180,7 +175,7 @@
     "termo": "instagram",
     "geo": "BR",
     "pontos": 91,
-    "ultimoValor": 68,
+    "ultimoValor": 86,
     "status": "wrapper-ok"
   },
   "resumo": {
