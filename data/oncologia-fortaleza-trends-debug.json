@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-15T07:10:50.045Z",
+  "executadoEm": "2026-12-21T19:36:34.328Z",
   "geoPrincipal": "BR-CE",
   "geoFallback": "BR",
   "termosCarregados": 17,
@@ -46,7 +46,7 @@
         {
           "termo": "ICC Fortaleza",
           "status": "ok",
-          "ultimo": 2
+          "ultimo": 13
         }
       ]
     },
@@ -86,7 +86,7 @@
         },
         {
           "termo": "câncer de mama Fortaleza",
-          "status": "ok",
+          "status": "sem-interesse-detectado",
           "ultimo": 0
         },
         {
@@ -109,36 +109,36 @@
         {
           "geo": "BR-CE",
           "status": "ok",
-          "pontos": 91
+          "pontos": 0
+        },
+        {
+          "geo": "BR",
+          "status": "ok-fallback",
+          "pontos": 0
         }
       ],
-      "geoUsado": "BR-CE",
-      "pontos": 91,
+      "geoUsado": "BR",
+      "pontos": 0,
       "resultadosPorTermo": [
         {
           "termo": "biópsia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "imunoterapia Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "PET scan Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "medicamento oncológico SUS",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "plano de saúde oncologia Ceará",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         }
       ]
     },
@@ -152,21 +152,24 @@
         {
           "geo": "BR-CE",
           "status": "ok",
-          "pontos": 91
+          "pontos": 0
+        },
+        {
+          "geo": "BR",
+          "status": "ok-fallback",
+          "pontos": 0
         }
       ],
-      "geoUsado": "BR-CE",
-      "pontos": 91,
+      "geoUsado": "BR",
+      "pontos": 0,
       "resultadosPorTermo": [
         {
           "termo": "onco Ceará",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         },
         {
           "termo": "câncer infantil Fortaleza",
-          "status": "sem-interesse-detectado",
-          "ultimo": 0
+          "status": "indisponivel"
         }
       ]
     }
@@ -175,13 +178,13 @@
     "termo": "instagram",
     "geo": "BR",
     "pontos": 91,
-    "ultimoValor": 86,
+    "ultimoValor": 71,
     "status": "wrapper-ok"
   },
   "resumo": {
-    "comDados": 2,
-    "semDados": 0,
-    "semInteresse": 15,
+    "comDados": 1,
+    "semDados": 7,
+    "semInteresse": 9,
     "total": 17
   }
 }
