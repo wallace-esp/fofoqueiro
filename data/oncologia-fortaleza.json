@@ -5,12 +5,12 @@
   "segmento": "Oncologia",
   "cidade": "Fortaleza",
   "estado": "CE",
-  "atualizadoEm": "2026-12-27T15:55:44.239Z",
+  "atualizadoEm": "2026-12-28T20:28:04.211Z",
   "ultimaExecucao": {
-    "mode": "daily",
-    "em": "2026-12-27T15:55:44.239Z"
+    "mode": "weekly",
+    "em": "2026-12-28T20:28:04.211Z"
   },
-  "proximaAtualizacao": "notícias/leis diárias",
+  "proximaAtualizacao": "concorrência semanal",
   "noticias": [
     {
       "veiculo": "G1 Ceará",
@@ -1439,7 +1439,7 @@
       "geo": "BR-CE",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-12-21T19:36:37.910Z",
+      "coletadoEm": "2026-12-28T20:27:04.981Z",
       "confiabilidade": "BAIXA",
       "url": "https://trends.google.com/trends/explore?q=oncologia%20Fortaleza&geo=BR-CE"
     },
@@ -1466,7 +1466,7 @@
       "geo": "BR-CE",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-12-21T19:36:37.910Z",
+      "coletadoEm": "2026-12-28T20:27:04.981Z",
       "confiabilidade": "BAIXA",
       "url": "https://trends.google.com/trends/explore?q=tratamento%20de%20c%C3%A2ncer%20Fortaleza&geo=BR-CE"
     },
@@ -1497,7 +1497,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=quimioterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1527,16 +1527,17 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=radioterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
       "termo": "ICC Fortaleza",
-      "indiceInteresse": 13,
-      "volume": 13,
+      "indiceInteresse": 12,
+      "volume": 12,
       "incremento": 0,
       "tendencia": "estável",
       "serie": [
+        100,
         0,
         0,
         0,
@@ -1547,13 +1548,12 @@
         0,
         0,
         0,
-        0,
-        13
+        12
       ],
       "geo": "BR-CE",
       "status": "ok",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-12-21T19:36:37.910Z",
+      "coletadoEm": "2026-12-28T20:27:04.981Z",
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=ICC%20Fortaleza&geo=BR-CE"
     },
@@ -1577,12 +1577,12 @@
         0,
         0
       ],
-      "geo": "BR-CE",
+      "geo": "BR",
       "status": "sem-interesse-detectado",
       "fonte": "Google Trends",
-      "coletadoEm": "2026-12-21T19:36:41.187Z",
+      "coletadoEm": "2026-12-28T20:27:09.579Z",
       "confiabilidade": "BAIXA",
-      "url": "https://trends.google.com/trends/explore?q=Oncocl%C3%ADnicas%20Fortaleza&geo=BR-CE"
+      "url": "https://trends.google.com/trends/explore?q=Oncocl%C3%ADnicas%20Fortaleza&geo=BR"
     },
     {
       "termo": "CRIO Fortaleza",
@@ -1611,7 +1611,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=CRIO%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1641,7 +1641,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=hospital%20oncol%C3%B3gico%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1671,7 +1671,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20de%20mama%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1701,7 +1701,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=c%C3%A2ncer%20de%20pr%C3%B3stata%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "sem-interesse-detectado"
     },
     {
@@ -1731,7 +1731,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=bi%C3%B3psia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "indisponivel"
     },
     {
@@ -1761,7 +1761,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=imunoterapia%20Fortaleza&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "indisponivel"
     },
     {
@@ -1805,7 +1805,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=medicamento%20oncol%C3%B3gico%20SUS&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "indisponivel"
     },
     {
@@ -1835,7 +1835,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=plano%20de%20sa%C3%BAde%20oncologia%20Cear%C3%A1&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "indisponivel"
     },
     {
@@ -1865,7 +1865,7 @@
       "confiabilidade": "ALTA",
       "url": "https://trends.google.com/trends/explore?q=onco%20Cear%C3%A1&geo=BR-CE",
       "stale": true,
-      "ultimaTentativa": "2026-12-21T19:36:53.191Z",
+      "ultimaTentativa": "2026-12-28T20:27:20.949Z",
       "motivoFalha": "indisponivel"
     },
     {
@@ -1894,7 +1894,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:36:53.193Z",
+          "coletadoEm": "2026-12-28T20:27:20.951Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -1949,11 +1949,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
-          "diff": -1,
-          "pct": -100,
+          "diff": 0,
+          "pct": null,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -1972,7 +1972,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:36:57.953Z",
+          "coletadoEm": "2026-12-28T20:27:25.366Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2027,7 +2027,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2050,7 +2050,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:02.473Z",
+          "coletadoEm": "2026-12-28T20:27:29.665Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2105,7 +2105,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2128,7 +2128,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:06.985Z",
+          "coletadoEm": "2026-12-28T20:27:34.004Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2183,11 +2183,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
-          "diff": 0,
-          "pct": null,
+          "diff": -1,
+          "pct": -100,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -2206,7 +2206,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:11.516Z",
+          "coletadoEm": "2026-12-28T20:27:38.440Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2261,7 +2261,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2284,18 +2284,27 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:15.955Z",
+          "coletadoEm": "2026-12-28T20:27:42.703Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
         },
         "interesseTrends": {
-          "valor": null,
-          "fonte": null,
-          "coletadoEm": null,
-          "confiabilidade": "SEM_DADO",
-          "evidencia": false,
-          "motivo": "Sem interesse detectado no período"
+          "valor": 100,
+          "serie": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            100
+          ],
+          "fonte": "Google Trends",
+          "coletadoEm": "2026-12-28T20:27:42.856Z",
+          "confiabilidade": "MEDIA",
+          "evidencia": true
         },
         "googleMaps": {
           "valor": null,
@@ -2339,14 +2348,18 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
-          "diff": 0,
-          "pct": null,
+          "diff": -2,
+          "pct": -100,
           "diasEntre": 28
         },
-        "interesseTrends": null,
+        "interesseTrends": {
+          "diff": 5,
+          "pct": 5.3,
+          "diasEntre": 28
+        },
         "gmnAvaliacao": null,
         "gmnReviews": null,
         "instagramFollowers": null
@@ -2360,23 +2373,12 @@
       "googleMapsUrl": null,
       "indicadores": {
         "mencoes30d": {
-          "valor": 2,
+          "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:20.511Z",
+          "coletadoEm": "2026-12-28T20:27:47.040Z",
           "confiabilidade": "ALTA",
-          "evidencia": true,
-          "exemplos": [
-            {
-              "titulo": "Gato é resgatado sem ferimentos após cair do quarto andar em fosso de prédio em Fortaleza; vídeo",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/gato-e-resgatado-sem-ferimentos-apos-cair-do-quarto-andar-em-fosso-de-predio-em-fortaleza-video.ghtml",
-              "data": "2026-12-21"
-            },
-            {
-              "titulo": "Elmano divulga secretários da Saúde, Educação e Proteção Social e presidente da Etice para novo mandato",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/elmano-divulga-novos-secretarios.ghtml",
-              "data": "2026-12-21"
-            }
-          ]
+          "evidencia": false,
+          "exemplos": []
         },
         "interesseTrends": {
           "valor": null,
@@ -2428,11 +2430,11 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
-          "diff": 0,
-          "pct": 0,
+          "diff": -4,
+          "pct": -100,
           "diasEntre": 28
         },
         "interesseTrends": null,
@@ -2451,7 +2453,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:24.947Z",
+          "coletadoEm": "2026-12-28T20:27:51.345Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2506,7 +2508,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2529,7 +2531,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:29.376Z",
+          "coletadoEm": "2026-12-28T20:27:55.654Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2584,7 +2586,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2607,7 +2609,7 @@
         "mencoes30d": {
           "valor": 0,
           "fonte": "Google News + RSS imprensa (dedup)",
-          "coletadoEm": "2026-12-21T19:37:33.954Z",
+          "coletadoEm": "2026-12-28T20:27:59.969Z",
           "confiabilidade": "ALTA",
           "evidencia": false,
           "exemplos": []
@@ -2662,7 +2664,7 @@
       },
       "evolucao30d": {
         "status": "ok",
-        "periodo": "2026-11-23 → 2026-12-21",
+        "periodo": "2026-11-30 → 2026-12-28",
         "diasEntre": 28,
         "mencoes": {
           "diff": 0,
@@ -2696,47 +2698,15 @@
       "confianca": "ALTA"
     },
     {
-      "titulo": "Adequação regulatória — Dispõe sobre a avaliação e a realização de projetos-piloto de terapia assistida ",
-      "descricao": "Ato de impacto ALTO por Câmara dos Deputados. Rodada com jurídico e comunicação para adaptar materiais e contratos.",
-      "tipo": "adequacao-regulatoria",
-      "prioridade": "ALTA",
-      "sinais": [
-        {
-          "fonte": "Câmara dos Deputados",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667007",
-          "data": "2026-12-16"
-        }
-      ],
-      "recomendacao": "Convocar jurídico + comunicação.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
-      "titulo": "Adequação regulatória — Justiça mantém obrigação do Estado de fornecer medicamento oncológico não incorp",
-      "descricao": "Ato de impacto ALTO por Regulatório (via imprensa). Rodada com jurídico e comunicação para adaptar materiais e contratos.",
-      "tipo": "adequacao-regulatoria",
-      "prioridade": "ALTA",
-      "sinais": [
-        {
-          "fonte": "Regulatório (via imprensa)",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFRLeGlaUXAyZ1ZkOEc5ZGVIYnMzLXRWVGo5c0I0R052UHZTYXoxWTJJTi1PZ1NpTVBxVzFJWk5aekNnWmF6YXBWWUlpTktmSHhJOGtjaHV2V1dnTlpWX1YtaGpZRms3OWxuYXZJUDR3c3ZmU3lnVEVEQlJTZVhFZmVaNkJnVlhkOFJHdWk2czRzV3NQdDEwU1RhZ0dBczJJSnBGSQ?oc=5",
-          "data": "2026-12-02"
-        }
-      ],
-      "recomendacao": "Convocar jurídico + comunicação.",
-      "origem": "auto",
-      "confianca": "ALTA"
-    },
-    {
-      "titulo": "Janela de posicionamento — Expansão: Hospital Regional de Crateús é inaugurado e deve atender pop",
-      "descricao": "Movimentação \"Expansão\" em 2026-12-16. Momento de reforçar mensagens de solidez e diferenciação.",
+      "titulo": "Janela de posicionamento — Fusão: Vitória na saúde! SUS incorpora medicamento contra câncer de",
+      "descricao": "Movimentação \"Fusão\" em 2026-12-22. Momento de reforçar mensagens de solidez e diferenciação.",
       "tipo": "posicionamento",
       "prioridade": "MÉDIA",
       "sinais": [
         {
-          "fonte": "G1 Ceará",
-          "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/governo-do-ceara-inaugura-hospital-regional-de-crateus.ghtml",
-          "data": "2026-12-16"
+          "fonte": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0pweW9ZLWdsM2hKWWxnX0ZwVU85aUJUNFJYNVpxazRKbzFJUEJPLVVEM05WTkZpTkQ5end5RFRfNVB4NDZPaEdHbF92QlMtZDhXdVZ0ZFE3QjBDQ3ZHak8yOWVrX2pQT1lDYmtpa3d4VDEzcGNLWXVkRWMxam1ZNzhTYVhWWHRCV3NJQXRDem9EU1YzdU9hQWtwcnJFRllZaUZqSEN3REN2VkNoZkNZQWZQb2JuM29ndDNmeWltS3dIWkdt?oc=5",
+          "data": "2026-12-22"
         }
       ],
       "recomendacao": "Pauta de conteúdo reforçando atributos comparativos.",
@@ -2748,6 +2718,6 @@
   "origem": {
     "motor": "ingest.mjs",
     "versao": "2.1",
-    "mode": "daily"
+    "mode": "weekly"
   }
 }

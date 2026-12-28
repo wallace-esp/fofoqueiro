@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-21T19:36:34.328Z",
+  "executadoEm": "2026-12-28T20:27:02.435Z",
   "geoPrincipal": "BR-CE",
   "geoFallback": "BR",
   "termosCarregados": 17,
@@ -46,7 +46,7 @@
         {
           "termo": "ICC Fortaleza",
           "status": "ok",
-          "ultimo": 13
+          "ultimo": 12
         }
       ]
     },
@@ -63,10 +63,15 @@
         {
           "geo": "BR-CE",
           "status": "ok",
+          "pontos": 0
+        },
+        {
+          "geo": "BR",
+          "status": "ok-fallback",
           "pontos": 91
         }
       ],
-      "geoUsado": "BR-CE",
+      "geoUsado": "BR",
       "pontos": 91,
       "resultadosPorTermo": [
         {
@@ -178,7 +183,7 @@
     "termo": "instagram",
     "geo": "BR",
     "pontos": 91,
-    "ultimoValor": 71,
+    "ultimoValor": 69,
     "status": "wrapper-ok"
   },
   "resumo": {
