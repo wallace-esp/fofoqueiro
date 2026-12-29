@@ -5,88 +5,130 @@
   "segmento": "Oncologia",
   "cidade": "Fortaleza",
   "estado": "CE",
-  "atualizadoEm": "2026-12-28T20:28:04.211Z",
+  "atualizadoEm": "2026-12-29T16:59:25.015Z",
   "ultimaExecucao": {
-    "mode": "weekly",
-    "em": "2026-12-28T20:28:04.211Z"
+    "mode": "daily",
+    "em": "2026-12-29T16:59:25.015Z"
   },
-  "proximaAtualizacao": "concorrência semanal",
+  "proximaAtualizacao": "notícias/leis diárias",
   "noticias": [
     {
       "veiculo": "G1 Ceará",
-      "titulo": "O que se sabe sobre a prisão de nove policiais suspeitos de fraudar concurso da Polícia Civil do Ceará",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/o-que-se-sabe-sobre-a-prisao-de-nove-policiais-suspeitos-de-fraudar-concurso-da-policia-civil-do-ceara.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Jaguaribe, no interior do Ceará, registra maior temperatura do Brasil, com mais de 40°C",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/jaguaribe-maior-temperatura-do-brasil.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
       "origem": "auto",
-      "incluir": true,
-      "score": 3,
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Feriado de 1º de janeiro: veja o que abre e o que fecha em Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/feriado-1o-de-janeiro-veja-o-que-abre-e-o-que-fecha-em-fortaleza.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Faixa exclusiva de ônibus da Bezerra de Menezes será liberada para demais veículos no dia 31 de dezembro, em Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/faixa-exclusiva-de-onibus-da-bezerra-de-menezes-sera-liberada-para-demais-veiculos-no-dia-31-de-dezembro-em-fortaleza.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Guarda municipal salva bebê engasgado na noite de Natal, em Fortaleza; veja vídeo",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/guarda-municipal-salva-bebe-engasgado-na-noite-de-natal-em-fortaleza-veja-video.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "PM preso em Fortaleza após tentar fugir de abordagem e colidir em viatura estava com arma furtada",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/pm-preso-em-fortaleza-apos-tentar-fugir-de-abordagem-e-colidir-em-viatura-estava-com-arma-furtada.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Polícia apreende mais de 47 mil comprimidos de uso controlado em meio ao lixo em Fortaleza",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/policia-apreende-mais-de-47-mil-comprimidos-de-uso-controlado-em-meio-ao-lixo-em-fortaleza.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Viçosa do Ceará (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-vicosa-do-ceara-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 2,
+      "tema": "local",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Homem é preso por suspeita de homicídio; vítima foi encontrada por pedestre esfaqueada",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/homem-e-preso-por-homicidio.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 1,
       "tema": "saúde",
       "tom": "Neutro"
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Ceará deve ter temperaturas de até 40 °C nos próximos dias",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/ceara-deve-ter-temperaturas-de-ate-40-c-nos-proximos-dias.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Acidente entre ônibus e moto deixa dois mortos e feridos em Canindé, no Ceará",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/acidente-entre-onibus-e-moto-deixa-dois-mortos-e-feridos-em-caninde-no-ceara.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Fã de Luiz Gonzaga reúne mais de 500 obras em memorial dedicado ao ídolo em Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/fa-de-luiz-gonzaga-reune-mais-de-500-obras-em-memorial-dedicado-ao-idolo-em-fortaleza.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Viçosa do Ceará (CE): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-vicosa-do-ceara-ce-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 2,
-      "tema": "local",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Operação apreende nove motos com descargas barulhentas em Juazeiro do Norte",
-      "url": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/27/operacao-apreende-nove-motos-com-descargas-barulhentas-em-juazeiro-do-norte.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Mulher é presa após corpo de recém-nascido ser encontrado dentro de fogão em Juazeiro do Norte",
+      "url": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/29/mulher-presa-juazeiro-do-norte.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -98,9 +140,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Varjota (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-varjota-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Insano: quais são as orientações e restrições para utilizar o brinquedo de 41 metros de altura em que corretor descolou e vídeo viralizou",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/insano-brinquedo-em-que-corretor-descolou-video-viralizou.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -112,9 +154,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tamboril (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tamboril-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Várzea Alegre (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-varzea-alegre-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -126,9 +168,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tianguá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tiangua-ce-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Uruoca (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-uruoca-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -140,107 +182,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tauá (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-taua-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tururu (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tururu-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Umirim (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-umirim-ce-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Uruoca (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-uruoca-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para São João do Jaguaribe (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-joao-do-jaguaribe-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Umari (CE): Dia de sol com névoa fraca ao amanhecer e à noite",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-umari-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tarrafas (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tarrafas-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
-      "veiculos": [
-        "G1 Ceará"
-      ],
-      "origem": "auto",
-      "incluir": false,
-      "score": 0,
-      "tema": "outro",
-      "tom": "Neutro"
-    },
-    {
-      "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Reriutaba (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-reriutaba-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pedra Branca (CE): Tempo nublado pela manhã, com possibilidade de garoa; tarde de sol com diminuição de nuvens, noite com muita nebulosidade",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pedra-branca-ce-tempo-nublado-pela-manha-com-possibilidade-de-garoa-tarde-de-sol-com-diminuicao-de-nuvens-noite-com-muita-nebulosidade.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -253,8 +197,8 @@
     {
       "veiculo": "G1 Ceará",
       "titulo": "Previsão do tempo hoje para Uruburetama (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-uruburetama-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-uruburetama-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -266,9 +210,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Senador Pompeu (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-senador-pompeu-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pereiro (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pereiro-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -280,9 +224,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Várzea Alegre (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-varzea-alegre-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tianguá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tiangua-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -294,9 +238,37 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Trairi (CE): Sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-trairi-ce-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tamboril (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tamboril-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Tarrafas (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tarrafas-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Solonópole (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-solonopole-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -309,8 +281,8 @@
     {
       "veiculo": "G1 Ceará",
       "titulo": "Previsão do tempo hoje para São Luís do Curu (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-luis-do-curu-ce-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-luis-do-curu-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -322,9 +294,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Russas (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-russas-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Umirim (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-umirim-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -336,9 +308,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Poranga (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-poranga-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Umari (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-umari-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -350,9 +322,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tabuleiro do Norte (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tabuleiro-do-norte-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Senador Sá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-senador-sa-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -364,9 +336,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Ubajara (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ubajara-ce-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-pouca-nebulosidade.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Ubajara (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ubajara-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -378,9 +350,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Solonópole (CE): Dia de sol com névoa fraca ao amanhecer e à noite",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-solonopole-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Trairi (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-trairi-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -392,9 +364,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Quixeré (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-quixere-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tururu (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tururu-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -406,9 +378,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Tejuçuoca (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tejucuoca-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Saboeiro (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-saboeiro-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -420,9 +392,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Redenção (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-redencao-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Salitre (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-salitre-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -434,9 +406,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Sobral (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sobral-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tauá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-taua-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -448,9 +420,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para São Gonçalo do Amarante (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-goncalo-do-amarante-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para São João do Jaguaribe (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-joao-do-jaguaribe-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -462,9 +434,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Saboeiro (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-saboeiro-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tejuçuoca (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tejucuoca-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -476,9 +448,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Salitre (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-salitre-ce-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Reriutaba (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-reriutaba-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -490,9 +462,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Penaforte (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-penaforte-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Santa Quitéria (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santa-quiteria-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -504,9 +476,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Senador Sá (CE): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-senador-sa-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Senador Pompeu (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-senador-pompeu-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -518,9 +490,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Morrinhos (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-morrinhos-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Tabuleiro do Norte (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tabuleiro-do-norte-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -532,9 +504,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Santana do Acaraú (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santana-do-acarau-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Santana do Cariri (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santana-do-cariri-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -546,9 +518,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para São Benedito (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-benedito-ce-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-pouca-nebulosidade.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Sobral (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sobral-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -560,9 +532,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pacatuba (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pacatuba-ce-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para São Benedito (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-benedito-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -574,9 +546,37 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Quixelô (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-quixelo-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Quixeramobim (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-quixeramobim-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para Russas (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-russas-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
+      "veiculos": [
+        "G1 Ceará"
+      ],
+      "origem": "auto",
+      "incluir": false,
+      "score": 0,
+      "tema": "outro",
+      "tom": "Neutro"
+    },
+    {
+      "veiculo": "G1 Ceará",
+      "titulo": "Previsão do tempo hoje para São Gonçalo do Amarante (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-goncalo-do-amarante-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -589,8 +589,8 @@
     {
       "veiculo": "G1 Ceará",
       "titulo": "Previsão do tempo hoje para Pentecoste (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pentecoste-ce-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pentecoste-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -602,9 +602,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Santa Quitéria (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santa-quiteria-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Nova Olinda (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-nova-olinda-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -616,9 +616,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Quixadá (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-quixada-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Penaforte (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-penaforte-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -630,9 +630,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Piquet Carneiro (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-piquet-carneiro-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Paramoti (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-paramoti-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -644,9 +644,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Porteiras (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-porteiras-ce-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Redenção (CE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-redencao-ce-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -658,9 +658,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Paramoti (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-paramoti-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Santana do Acaraú (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santana-do-acarau-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -672,9 +672,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Potengi (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-potengi-ce-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pacoti (CE): Sol com muitas nuvens de manhã passando a nublado, com possibilidade de garoa, à noite; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pacoti-ce-sol-com-muitas-nuvens-de-manha-passando-a-nublado-com-possibilidade-de-garoa-a-noite-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -686,9 +686,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Quixeramobim (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-quixeramobim-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pindoretama (CE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pindoretama-ce-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -700,9 +700,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pacajus (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pacajus-ce-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Potengi (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-potengi-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -714,9 +714,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pires Ferreira (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pires-ferreira-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Piquet Carneiro (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-piquet-carneiro-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -728,9 +728,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pereiro (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pereiro-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Porteiras (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-porteiras-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -742,9 +742,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pacoti (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pacoti-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pacujá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pacuja-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -756,9 +756,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Potiretama (CE): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-potiretama-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Novo Oriente (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-novo-oriente-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -770,9 +770,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pindoretama (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pindoretama-ce-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Icó (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ico-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -784,9 +784,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Santana do Cariri (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santana-do-cariri-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Potiretama (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-potiretama-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -798,9 +798,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Quiterianópolis (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-quiterianopolis-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Morrinhos (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-morrinhos-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -812,9 +812,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Mucambo (CE): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-mucambo-ce-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Quixeré (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-quixere-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -826,9 +826,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Morada Nova (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-morada-nova-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Poranga (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-poranga-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -840,9 +840,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pedra Branca (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pedra-branca-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Paraipaba (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-paraipaba-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -854,9 +854,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Palhano (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-palhano-ce-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Morada Nova (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-morada-nova-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -868,9 +868,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Paracuru (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-paracuru-ce-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Paracuru (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-paracuru-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -882,9 +882,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Ocara (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ocara-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Palmácia (CE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-palmacia-ce-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -896,9 +896,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Palmácia (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-palmacia-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Pacatuba (CE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pacatuba-ce-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -910,9 +910,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Paraipaba (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-paraipaba-ce-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Mucambo (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mucambo-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -924,9 +924,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Parambu (CE): Muitas nuvens o dia todo, com aberturas de sol",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-parambu-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Parambu (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-parambu-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -938,9 +938,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Meruoca (CE): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-meruoca-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Ocara (CE): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ocara-ce-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -952,9 +952,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Pacujá (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pacuja-ce-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Orós (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-oros-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -966,9 +966,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Novo Oriente (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-novo-oriente-ce-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Palhano (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-palhano-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -980,9 +980,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Jardim (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-jardim-ce-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Nova Russas (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-nova-russas-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -994,9 +994,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Miraíma (CE): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-miraima-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Marco (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-marco-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1008,9 +1008,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Nova Olinda (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-nova-olinda-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Missão Velha (CE): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-missao-velha-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1022,9 +1022,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Milagres (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-milagres-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Miraíma (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-miraima-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1036,9 +1036,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Moraújo (CE): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-moraujo-ce-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Limoeiro do Norte (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-limoeiro-do-norte-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1050,9 +1050,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Orós (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-oros-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Mulungu (CE): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mulungu-ce-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1064,9 +1064,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Martinópole (CE): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-martinopole-ce-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Massapê (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-massape-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1078,9 +1078,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Marco (CE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-marco-ce-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Jati (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-jati-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1092,9 +1092,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Lavras da Mangabeira (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-lavras-da-mangabeira-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Mombaça (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mombaca-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1106,9 +1106,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Missão Velha (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-missao-velha-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Milhã (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-milha-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1120,9 +1120,9 @@
     },
     {
       "veiculo": "G1 Ceará",
-      "titulo": "Previsão do tempo hoje para Milhã (CE): Sol com algumas nuvens; não chove",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-milha-ce-sol-com-algumas-nuvens-nao-chove.ghtml",
-      "data": "2026-12-27",
+      "titulo": "Previsão do tempo hoje para Madalena (CE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-madalena-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "data": "2026-12-29",
       "veiculos": [
         "G1 Ceará"
       ],
@@ -1137,9 +1137,108 @@
     {
       "titulo": "Matéria legislativa",
       "fonte": "Senado Federal",
-      "data": "2026-12-27",
+      "data": "2026-12-29",
       "url": "https://www25.senado.leg.br/",
       "tema": "legislativo-federal",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Ministério da Saúde lança censo sobre mamografia no SUS - Portal do Marcos Santos",
+      "fonte": "Ministério da Saúde",
+      "data": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDlJbnRsRGxwN2tOZkRKNVdFNFIwMEhmVldoVFdNMy1CZUNHT3U1T040cTlBeVplSjVVYlNwc2dqU3RaME1ucU5aYkt3M2tHYXhRQkJMVGtVOFVsZmlCMEJGTklpODUxSlI4eHQ3QzJyd3lwTlRYekNudDE1TlpFZTNRSjJ5UXZvR2tQTVdJZ2syc0pfSGZrTFRsQjctUW1z?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa manda apreender medicamento falsificado para câncer de mama - Roraima em Tempo",
+      "fonte": "Anvisa",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU94QjZWRXNMR1lRTlV6MDIyR3AtUHdOb2QxV3VRQ1N4d3RPb0oxbUxTRzE4ek9zRlpEa3JaY1paMVFFTVVkbndDdzNnYVdQWl90SEw1cXlkT3I1Zl9QaW5kSnVnNFRzT3U0UlJUWkhPOGRtZUlYNU1hY0dwem4xT19ueWc2RkFDWVg3V1VOWmNOVDNSQ0MxZkhzZWRyY1E4QnhPbkVzVjhsX1HSAasBQVVfeXFMTy1PeEI2VkVzTEdZUU5VejAyMkdwLVB3Tm9kMVd1UUNTeHd0T29KMW1MU0cxOHpPc0ZaRGtyWmNaWjFRRU1VZG53Q3czZ2FXUFpfdEhMNXF5ZE9yNWZfUGluZEp1ZzRUc091NFJSVFpITzhkbWVJWDVNYWNHcHpuMU9fbnlnNkZBQ1lYN1dVTlpjTlQzUkNDMWZIc2VkcmNROEJ4T25Fc1Y4bF9R?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Anvisa aprova nova terapia subcutânea para câncer de cabeça e pescoço - Estado de Minas",
+      "fonte": "Anvisa",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWExTi1vYmk4TmtFOEVNQmFYYlgyOGpwTXNwZnZjNVhWT3dfd1h1eVFScEFXdWY2T0RqUy1RUjJ2VmZqbzR2aDl1MExYSVpRNVRSYTl5V2Rad25jUnkxQlo1c25wMVRhRXpWb29ySUN0dVJyWkQ2cV9xTGt0TUFPOG5HOVZqRE8zaVN4OFhZR3JqV1NxVWwtekVlMDVUVzN5VFRaUXVvaTZWSHpNMFZmN1A4THJOYnUwZ1RlaWNhNNIBxAFBVV95cUxNR3pQeFVndXNvLTBBWVlEQUtHZnZUU2R1X0Exb1hBU1B0eXkxVnhPWEtxdGlxWFBaRi1wdXFndGNGUEhXSHZxZXdKckczbkFZNlFWXzBtYzNpNXhHLXlhV2JtaThFVG5RWWMzLWMxMVc5ZmJ2bC1zQzlmU0ZvQUNQOEFFSU85NVVlRHF2QUdqZzlTbFNQdG80bEhuTUkxa0NLeHVDd0gzNXI1Q2xrak1SaFBVNXQzdTF1dkxxUHdxSUtndVFV?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Keytruda: Ministério da Saúde negocia desconto para ampliar acesso no SUS - Afya | Home",
+      "fonte": "Ministério da Saúde",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2FtQ2NyZENfQnB0SkNhUmF4aGpHMTRPNGFSS0tzUHZuZVFnR3p3VUliTHVwd3FDSWtQOGJZbndvd2FKb0VPTDgtcHZGRG9EUE5WZzBMRmFrXzVlamNrZ1pPUEd0WVVHVkJOMlp1TjRreGFxUWdmem1RUHRBUTJmdFYwMEVrSEVJR1NHVU95alNmbHdzbGdJbWxkYmtwV2ZhZXRaSlJVS1J2ZUFObHc?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Lançado censo para mapear mamografia e linha de cuidado do câncer de mama no SUS - Agência Gov",
+      "fonte": "Regulatório (via imprensa)",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2xaWTJLYmN2MEtWN3IzZERsQWlnc3JWRGlxcFdibHZOWHVLRUt3M0ZndG9pVUR4MkRzZ1Zfc0hkNmxmOG0zckl6NHRLNXdVek9sMWpuclFqeVJKWk1HVlQxQlZjMFN4Q3RUaUVfV0kzaVJ6bnltQmZxcnEtRVZ2WlNtSDZsZkJOZWdiUko1d2wxNkdTT21uVDZ4b2lZb2VKdEkwT3ByR1B2ZnVpWjNELWd2cHJqZkJwaVRYOEdCTDBOZkEyamFCbGdkMlVXOVI0M2hHcG9IQWswSi1NcTNVVllsQQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Ministério da Saúde fecha acordo com a MSD para oferecer o Keytruda no SUS - Agora RN",
+      "fonte": "Ministério da Saúde",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oQ0M4MEhMX2lFQzZ0ZFAyQ0kzSnltSW9rLUpiRTJvS2JHV0VJNk9jbEdZSl9admdxaldKZUpsNUlmQVY5NThJbEVJMG01Nms0X0JPM0FBOXdPRHRSa184SXNrX2tTUi1KbHpuU3pILVBwaEZMX1UtOGxB?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Ministério da Saúde prevê ampliar acesso à imunoterapia no SUS para cinco tipos de câncer - RCWTV",
+      "fonte": "Ministério da Saúde",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2FKRWlvUmczcEZwQVR6VWhkamcyQ3lXZ056TXJSanlGYTlzLXpWdjdnV0JWMTRCRm90aFJYQXJJZ21MbkNpVGdraDVQcDZKTjRJNXMzaUd1bFdUVzFuSGI1RV9vOUQzdjZ3b0Y5QnpUVHlVOUg3ZHc1ZWRES2lsSDZhSEw2YklXZDJHdi03UHUtbGVTOXpSOWdKczV5OXlYMWdwTVJaN2NrSUk1anJmbXZBeWprVHR6d05hYWtjaw?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Saúde seleciona 194 instituições para receber recursos destinados a projetos de oncologia e atenção à pessoa com deficiência - Bahia Na Política",
+      "fonte": "Regulatório (via imprensa)",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeWdpc0hfRVYzSGRjaDVnc29TeFEyYVJnMGRzUUxIaS0ySUhRSzB6SmRpUW5kcVdTc05FVnJ2alIycmRFS1JHTnhkUGY4N3pJenJ1TzlWbDNnNU12a0JQcVFVWHJIbG5GTXJJSkdaWFBFbDFEdVBkT2dEQlJQREJZcnRNTlJnQTlEc2QzQmRzSFBUMmtNQ2RhZThwSEE1enVQTHN3NHZNQUxMcXYxNFEzUjV5QzgtV2dSM1phUmRlekh5VjhwQlFpRnZvbTZTd05ZVVRfT1RhVDZXUk9CZU1uYm00WmxqQlo2VThFZQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Ministério da Saúde lança censo para mapear mamografia no SUS - Jornal Extra SC",
+      "fonte": "Ministério da Saúde",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGUteU9aVFVjQ2lyTXBfemRtcE0yXzRNMDlGMGN1ZnhnM2ZRa3piamZ3ZmFOdzNqQUJDQUtPTWlobVdUeEhfQjZBOUFRR0VMSVN6UjYyV0xFdEhHWTg1N2tCb3ZJdHBNbG1mMkNlQXdzSGg0a3Y4ZHcyWkdTZ0VzWERySlE5cmpZN3BndGlSOWVBNWxldW5rdTE5a2xtUQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Direito à saúde é destaque na Justiça Federal da 3ª Região em 2026 - Tribunal Regional Federal da 3ª Região",
+      "fonte": "Regulatório (via imprensa)",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVN0eVd6Uzc5TzhVUzZuY2swWDk4M25sS2lsd0thRzdHVnhJRzdxU1VQV2hjVndzUUR3dWFvWm5wWTZGaldDTmtxNDJWck9wSzlJZnBFR1lBQjRnQnVUY01DV1VUcng2ODJDQ1I2OEduTFFyaXh0UjdXMXZ5RkdfTkFxVDBJQlZOa1d6aDI1OWY5YlpKMVFlazJMN0wxU2xvVGRfV3ZNZXcyY0Q3SHA2MHZQWXAzSkxSTkdHUjJSUQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "Do Marco Civil à Lei da Dosimetria: confira os principais julgamentos do STF em 2026 - R7",
+      "fonte": "STF",
+      "data": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdk5lYWdLbW9vanlwY2VTU1dYQU5neEFreTRlLXNTTS1Kc2NRQS1GRWFaaVdwbHp2U19mcGV0ZU9GZGI1YkJ4blV2SzlxTDdoYW1VNmFUT1pMMGJaTkJNN08tWWc1bmhta09hQlEyZXAzVExvaE1sc3lNamg1YVIyTWNpTzZaNmVUQl8wMGFzSkp0bEJiQUpUc2k2TFRTMnVBdVFHMzlMVFN2ckY5ZzF0SjMweW1ySDVVMGwyaTNFTm9oT0Rs?oc=5",
+      "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
     },
@@ -1157,6 +1256,15 @@
       "fonte": "Regulatório (via imprensa)",
       "data": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUzA0a1lJN3c2ZjlZTWpVb3RIN2hWSHJmVlp4WkZjcTZYUjFfZFdaQ3paQk1SV0RjN1NUTnh6V2R3TVZ5c05hZGRDNmJMb3pBbW5PV3R0UW5Ha05XbGZlV1FPNE8wWGJUZ1pBMXhOeElKLUJibDVTYlNTYVFmTU1yZENab2JhRzl4Y3FadHI5NVdRc0NNdVMySGNLaXV4eFdicWhzaFhhMlFhRnUtRkI3NTVZRQ?oc=5",
+      "tema": "regulatório-noticia",
+      "impacto": "BAIXO",
+      "origem": "auto"
+    },
+    {
+      "titulo": "‘Manipulação de oncológicos será um desafio enorme’, afirma presidente da Anvisa - JOTA Info",
+      "fonte": "Anvisa",
+      "data": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmV2cXU0OEFCeWo5WlE2S1hWMC0zd1BMYzhaTUlDMDhqb1dzOWFKVHJuZmc1TkJPYjNZN0JlQVBXbzlxWG00R2NMQkVRamtrYXU5LU1JdEpFRzRpS3NfaktCejZ1OEtkWVFQQVAzbDR5dFRLRl9TcmpDWEFqbDdQWHU3dkx2UXFtNjIxY1NUNFkyeDZSbzBvX3ZEWWdHNnVpdXBtZm1SU0w?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1183,7 +1291,7 @@
       "titulo": "União doa terreno para construção de centro de oncologia em Campina Grande - Jornal da Paraíba",
       "fonte": "Regulatório (via imprensa)",
       "data": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU5aS1BpWVZIaFpWOHVybFczQmpyMUhTSlZWOHRGWTJreUtMYWZZZG00LWZLS0p3UlBPWUlzQThFbzE1c0R6Y0J5V3pvVVJKMTl0b053Y3B3WjY5cG1JZTByTzBiTTRpdGtjZFl4cGJYS2o5aGJJckM3YkV1WTdLSTVtSlBYVVVXSks0bm9tOU1BaWJxSWlEdGJ3cGJRdlhYM1JhUTFDSE5OTTFnbFdkcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU5aS1BpWVZIaFpWOHVybFczQmpyMUhTSlZWOHRGWTJreUtMYWZZZG00LWZLS0p3UlBPWUlzQThFbzE1c0R6Y0J5V3pvVVJKMTl0b053Y3B3WjY5cG1JZTByTzBiTTRpdGtjZFl4cGJYS2o5aGJJckM3YkV1WTdLSTVtSlBYVVVXSks0bm9tOU1BaWJxSWlEdGJ3cGJRdlhYM1JhUTFDSE5OTTFnbFdkc9IBuAFBVV95cUxPX09vRkRKQUt0eWpwYW5qSmxZZWNDMU5WcGpObEtpby1GTHRGWE5zUHE0V3JVWFNmMzJGNnhtbDFDeXZUU0tjY0lmcEU0OVFhLXUwMmRacUNqWXFFbldVajlVSFJQaTFINWJlRzI0Q2l1Q1ZiWDFGUlBBeVZSMkdEaWRfaWhVVTdpWDc3S0x0andocWQzZXpSR3o2RmJZbDU4ck9SNGdqSF9oYllDSVNIX09ubjNKMVly?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1207,19 +1315,10 @@
       "origem": "auto"
     },
     {
-      "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS; saiba mais - www.abcmais.com",
+      "titulo": "TRATAMENTO DE ALTO CUSTO PARA CINCO TIPOS DE CÂNCER PODE SER INCLUÍDO NO SUS - Metropolitana FM Caruaru",
       "fonte": "Regulatório (via imprensa)",
       "data": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFRudC03VEpVbTFaejBrMmlNSW5ZS2RmeFd3TmJNLTlLd0RBYlljQlZ1YUJjNzNmLWNZN3FsdEVyTURCV0JpamJtZVF6SkNoZGNLbWg4cjUxNXBfNjk4Qi1OUTdQdmRwYVhGek5rb3lJYzNlejVzSXVzM0NyYjkza24xcmxOUWp1UHN2TTUtazVreFluTm8yYy1udHlwZ2VGSjUxNUc0eGRsdw?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Medicamento de aproximadamente R$ 15 mil contra cinco tipos de câncer pode chegar ao SUS em 2027 - Banda B",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGJYYmdaSk1UM1ZGeW1zTkZEcWsyS05pOEpWUW9mS0owd2VtSEdmZEFPbXNLU3EydTVpdjFpX3BXUHRJMDVUOTZZdF93alA2NGVMdW1FQ1F6aFZjcmk3T2twTXR6U2VYZmQ3YnA5dXNiTUlYOVhHc0JadTByVTg3LS1PcndiaGIyWDNJTVB2NTNwMFhqMUVTMDU2QlNDSUdWX0NkOHVvUlJqVmZ6N3k4emQwbWg1OTlUMzJ5M2RwOEJmRkJWVDFFU1NTNNIB0AFBVV95cUxPUUl5MnhMcXFVTDMzVkJEbVNNUHh5dF82eGZaQXN3UlppQVk4STcwalk1b2hpelluQTVuWUktdldldGdBR005RFNTSWl4bWN5dkNDU0JjY2M0M1hRdWtsNFFnZVJxYm90eW13QVdjSF9fSzVfMFpSVFlLWEZMM3JEWDVfMTk2bnRKa3YxUkVpOU1ZUlBMd2JzdV9mQXlpSE5PTFRaSzc0LU54RjZCczF5SWZKRWllT3lkOGNNeWxPSXNhcVVaTzZLV2FsYnpIVkJv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFJhVEZtdXZoTzk2ejRwdG84cFBJSEYtUHpOQkJ0VE1PbkQ2WU53ckVYekdhNWFmTklCODU3WTE0ZWRLeHJpTGY0RE85YVlIWjMyOWEtY0FHa1dxRk9yd2RNSHdQZE9YSVBsNlRFMWZDQTQ3NExNbmNHVHJoT0cyLTF1R0tJQWNQMU9fUmpkUjNTMHlvZ0Z1bVpHWHpid0g3ZnFqY3NnUmNzWXhuTFdSc1ZxTVJmdw?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1234,28 +1333,19 @@
       "origem": "auto"
     },
     {
-      "titulo": "Medicamento de alto custo contra cinco tipos de câncer pode chegar ao SUS em 2027 - Portal de Beltrão",
+      "titulo": "Medicamento de aproximadamente R$ 15 mil contra cinco tipos de câncer pode chegar ao SUS em 2027 - Banda B",
       "fonte": "Regulatório (via imprensa)",
       "data": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV01MUWZKRTJfVlMwOFZtOHdpNV80eGFGalJrRmxGbFNmR1VsQzEzRGZvekdGVkxtd3RkNTJtcjIzcWhhRUlCQ2NWdVpVbWlXNlQwd194ZW5DQWZXSUVXb19WWjNZQU9YNnVhSnQyREZSbnM5X3lfc2lPSTNtMnB1THJVMTdsZFA1V1JpRWdLVEFwckFmMnpZT09vRlFpTXZXMzlvTzNYMFhwQlhjeGl1bHRpM2lCT2lSRllwcGowRllvNk4zdjhoU1VaWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGJYYmdaSk1UM1ZGeW1zTkZEcWsyS05pOEpWUW9mS0owd2VtSEdmZEFPbXNLU3EydTVpdjFpX3BXUHRJMDVUOTZZdF93alA2NGVMdW1FQ1F6aFZjcmk3T2twTXR6U2VYZmQ3YnA5dXNiTUlYOVhHc0JadTByVTg3LS1PcndiaGIyWDNJTVB2NTNwMFhqMUVTMDU2QlNDSUdWX0NkOHVvUlJqVmZ6N3k4emQwbWg1OTlUMzJ5M2RwOEJmRkJWVDFFU1NTNNIB0AFBVV95cUxPUUl5MnhMcXFVTDMzVkJEbVNNUHh5dF82eGZaQXN3UlppQVk4STcwalk1b2hpelluQTVuWUktdldldGdBR005RFNTSWl4bWN5dkNDU0JjY2M0M1hRdWtsNFFnZVJxYm90eW13QVdjSF9fSzVfMFpSVFlLWEZMM3JEWDVfMTk2bnRKa3YxUkVpOU1ZUlBMd2JzdV9mQXlpSE5PTFRaSzc0LU54RjZCczF5SWZKRWllT3lkOGNNeWxPSXNhcVVaTzZLV2FsYnpIVkJv?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
     },
     {
-      "titulo": "TRATAMENTO DE ALTO CUSTO PARA CINCO TIPOS DE CÂNCER PODE SER INCLUÍDO NO SUS - Metropolitana FM Caruaru",
+      "titulo": "Medicamento de alto custo contra cinco tipos de câncer pode chegar ao SUS em 2027 - Portal Tri Notícias",
       "fonte": "Regulatório (via imprensa)",
       "data": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFJhVEZtdXZoTzk2ejRwdG84cFBJSEYtUHpOQkJ0VE1PbkQ2WU53ckVYekdhNWFmTklCODU3WTE0ZWRLeHJpTGY0RE85YVlIWjMyOWEtY0FHa1dxRk9yd2RNSHdQZE9YSVBsNlRFMWZDQTQ3NExNbmNHVHJoT0cyLTF1R0tJQWNQMU9fUmpkUjNTMHlvZ0Z1bVpHWHpid0g3ZnFqY3NnUmNzWXhuTFdSc1ZxTVJmdw?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "SUS pode oferecer imunoterapia para cinco tipos de câncer em 2027 - CBN Maceió",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY21YRkJLQklndVppcnQ4NEJnYUN5NjdZY09UTW1FV1ROcHV3blpIempCS205M1g1Ym1SM3JMZFptNFVoTWJEempiQWJCUUVFNkZBb05SbFJUengyclAwRGpnOVlHN0t5Q2xNNHlhdTA5ZkMxcDU0V1pacy1fWHB3UlBLelRhazhiWWwtWDMxU1Y2bVczWUFCeGdtNWg0UzdkekpKZG96Yw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcDd1WTN1d3EyZnQtaDZRU2hFV2t4eTdLblp2SUhfaHU0R0hWMEV4bjlETUQyRGVNS2U2VG1mbXVPbVJRY2JKZTdaSDh5UTg2LWpPMWZpOWZtRER3NXJzWVZlT3JwQ3pxRGFuUjlmTmVxOFcwVDZ6QnU0SjEtelJISXdoTzFnT1BXVi1zNnF1VDZNTXFuc2g0WEttcWpTd1dGYVFVSEUtNm5JZG0zZ24yVlBhWXZKdkxadEdKUlZiWGE1MjA?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
       "origem": "auto"
@@ -1312,96 +1402,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWRpdkRmeVBEY1ZfV1ZZcnZkcHBtRy1wclV6RXU2RUNEVnBJdWppcUpGclpnX2JiVXkwZXZSMFdDeWdLcFBLY1Rva0YzUnpPVERqMjdfYjNpOExjcTZfTVhtWFRoZkVlcUlQSVVaTzZlYXpacTZiMncyMmd3V2hXMjJHclctMkNBVU81TEpYRHF6c3htYklHZzM3Rm1rY3Q4LU9TNV96cm4wOEp1TmhEcFVR?oc=5",
       "tema": "regulatório-noticia",
       "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Medicamento contra cinco tipos de câncer deve ser incorporado ao SUS em 2027 - Jornal GGN",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmtXQXhhY3BleWdFZTlMY1BaWFZzdUhYXzJFcUE4RXJtbDJobE00aC1DbkVLQ2dWU1dTM0k3WDNjdHFnM2dhNlhWLTdmZFhKWlRwbXRaTHpQaE9zMGJwNk0zUTZ2MlhuLTBiSGx4eEVjc3huUVJ5aS1oOTVTS09hUlNtWFpxbEZ2ZHlBQThQV0llMnkwTGtYalRheTl4TXlwMmNKZmxqeVRYU3At?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "SUS pode oferecer remédio de R$ 15 mil contra cinco tipos de câncer a partir de 2027 - Paralelo 29",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2pfM055QlN3Z2VlWFdxM0M5ZkF0cjVDVUJpZmFRa2R0dlZGMW94aTJGZENSM3U2UHFMZHBUa0VoUllDXzBCVGxiM0VpbTZvdXRqZXh1a1QwdVZFTDNwRnc1SDJRWklsYmVnVnFDdXhtYWc0b0dQWEt6emtSa0xaT3dITGFKcG9kRjd0NklPNHI2VmFZVjM1b2RIWHI3MXpSQTRIYmJJWTJySXBlR2N0bWxNUlkxWFBsd1RsQjJn?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Altera a Lei nº 5.081, de 24 de agosto de 1966, para especificar competências do cirurgião-dentista relativas à assistência odontológica e à solicitação de exames complementares, e a Lei nº 9.656, de 3 de junho de 1998, para disciplinar a cobertura desses exames na saúde suplementar. (PL 6829/2026)",
-      "fonte": "Câmara dos Deputados",
-      "data": "2026-12-22",
-      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668222",
-      "tema": "legislativo-federal",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Ministério da Saúde realiza Censo da Mamografia e mobiliza gestores municipais do SUS - COSEMS/SP",
-      "fonte": "Ministério da Saúde",
-      "data": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUEFHdml5MW4zTDFlVkRmYVc0ZFQ3VTRqaGpOOWFwS0VNd3AtLU4tWWFENGNHMDJHUjhISzJaeHR3eHdadWR4WC1yZnZ4VnFEMU9qanZUT0Jfc3JTY1F0amswaXV3Q3lyQno0dzlSdUFfV3F6Y05wX09GMkI2SF9YY2ZJSTVSUjJiMkNIRXMwbUhjWmJkMlpKQkVPUXVyamFRTS1zelpmRHhhREVRbHNOVURfRTV0RUxKMThDVnZJeUs?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Altera a Lei nº 8.080, de 19 de setembro de 1990 – Lei Orgânica da Saúde, e a Lei nº 9.656, de 3 de junho de 1998, para assegurar acessibilidade, comunicação adequada e tempo assistencial compatível com as necessidades das pessoas com deficiência na prestação de serviços de telessaúde, e dá outras providências. (PL 6539/2026)",
-      "fonte": "Câmara dos Deputados",
-      "data": "2026-12-21",
-      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667836",
-      "tema": "legislativo-federal",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Direito à saúde é destaque na Justiça Federal da 3ª Região em 2026 - Tribunal Regional Federal da 3ª Região",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWxSREphY3RHLXd0YnU4N0NHZkM2WGJ6elhKNlRUV0NyOE9ZVXFmOWJCZ0FGdlFzbUlTN3JDSGw3Y3R0OE1qcTkxVm9qYU5QLXc3YXdDcXEzQlh6U3ctUVMxNUhYWXFqaWRoYmtZR0czRjNZX1VQTE5Qb2dZUjhaMTlsdk50VmVSM0VVYnVRRjN1NWRsOTVFWml3MTRyYlJGYzc0aGlsc0lRYlAxUkJiakI2VQ?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Altera a Lei nº 10.289, de 20 de setembro de 2001, que “institui o Programa Nacional de Controle do Câncer de Próstata”, para disciplinar a divulgação de informações para a prevenção e a conscientização sobre o câncer de próstata. (PL 87/2025)",
-      "fonte": "Câmara dos Deputados",
-      "data": "2026-12-18",
-      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667570",
-      "tema": "legislativo-federal",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Cosaúde encerra 2026 com debate do lebriquizumabe para adolescentes e análise da participação social sobre terapias para câncer renal e colangiocarcinoma - BioredBrasil",
-      "fonte": "Regulatório (via imprensa)",
-      "data": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQS2JTRzBwTEpuRzJvaGZMcnctU2dmLS0zbzROQ0NuLWo2Zi12UmFhZTNoVXZOZzRuTUJlZzZ0Ny1LLUpCbkNmNFYtR1VPNG9wZFNKeG1lR2FkWHAyanZOSEV3NjJEOGVXclNieEJKS0RKbHVKbi1BQVFSTFpVc2ZwbHYtWE1abDV2cDl6c1J2cEVJcWx2S0VIak5jUVg3NGRwbUkwU2RXTktsZ0dfN1J3MGVHSXpxbzNEXzkxUG02M2tBdFQ4RFdpYmpHZDhKdkdqTzNGWXQzTnNWb09WcEVsbVpQc3ZfenJjN01nQ1U3U1hPdFJ0MnJadjlpeFhYSG9YQUZjQ1JoUTNzdjliQ1JLWVU2UWI?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia - Governo Federal",
-      "fonte": "Ministério da Saúde",
-      "data": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5",
-      "tema": "regulatório-noticia",
-      "impacto": "BAIXO",
-      "origem": "auto"
-    },
-    {
-      "titulo": "Altera a Lei nº 9.656, de 3 de junho de 1998, para estabelecer a cobertura obrigatória do atendimento em psicomotricidade clínica para crianças e adolescentes nos planos privados de assistência à saúde que incluam atendimento ambulatorial. (PL 6371/2026)",
-      "fonte": "Câmara dos Deputados",
-      "data": "2026-12-16",
-      "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667009",
-      "tema": "legislativo-federal",
-      "impacto": "ALTO",
       "origem": "auto"
     }
   ],
@@ -2718,6 +2718,6 @@
   "origem": {
     "motor": "ingest.mjs",
     "versao": "2.1",
-    "mode": "weekly"
+    "mode": "daily"
   }
 }
